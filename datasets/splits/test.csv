@@ -1,0 +1,1001 @@
+nl,regex
+"lines with a number, letter, or 'dog' before a lower-case letter",(([0-9])|([A-Za-z])|(dog)).*([a-z]).*
+lines not having a letter or a capital and not a lower-case letter,~((([A-Za-z])|([A-Z]))&([a-z]))
+lines with some kind of letter or vowel or the string 'dog',.*([AEIOUaeiou])|(dog)|([A-Za-z]).*
+"Lines including the words 'dog', 'truck', and at least 6 lower case letters","(.*(dog)&(truck)&([a-z]).*){6,}"
+lines with a lower-case letter before a capital letter,([a-z]).*(([A-Z])+).*
+lines with 7 or more of a lower-case or capital letter,"(([a-z])|([A-Z])){7,}"
+lines with a vowel before a number,([AEIOUaeiou]).*((.)&([0-9])).*
+"lines with a letter before ending with vowel, 4 or more times","([A-Za-z]).*((.*)(([AEIOUaeiou]){4,})).*"
+"Items with a small letter, a vowel, or 'dog' in front of 'truck'.",((dog)|([AEIOUaeiou])|([a-z])).*(truck).*
+lines that end with a vowel followed by a character,(.*)([AEIOUaeiou].*..*)
+"lines not starting with character, 2 or more times","~(((.)(.*)){2,})"
+lines without a lower-case letter or with capital letter,((~([a-z]))|([A-Z]))+
+lines containing string 'dog' or number at least once,(.*(dog)|([0-9]).*)+
+"lines with words with letter, 6 or more times","\b([A-Za-z]){6,}\b"
+lines which are not containing only the string 'dog',~(dog)
+lines that contain a character and ends with a letter,(.).*((.*)([A-Za-z])).*
+lines that do not have the string 'dog' and a vowel before a capital letter,([AEIOUaeiou].*[A-Z].*)&((dog)*)
+lines starting with character before lower-case letter or letter,(((.).*([a-z]).*)|([A-Za-z]))(.*)
+Items with a letter preceding an upper case letter at least six times.,"([A-Za-z].*[A-Z].*){6,}"
+lines with the string 'dog' before letter or vowel,(dog).*(([A-Za-z])|([AEIOUaeiou])).*
+lines not starting in the string 'dog' before number,~(((dog)(.*)).*([0-9]).*)
+"lines with the string 'dog', 'truck', or 'ring' before a letter",((dog)|(truck)|(ring)).*([A-Za-z]).*
+lines containg words where a letter precedes a vowel,\b([A-Za-z]).*([AEIOUaeiou]).*\b
+lines without a vowel or a number,~(([AEIOUaeiou])|([0-9]))
+lines containing the string 'dog' after a capital letter,\b([A-Z]).*(dog).*\b
+lines with 'dog' before 'truck' or 'ring' once,((dog).*(truck).*)|((ring)+)
+lines without the string 'dog' or number,~((.*dog.*)&([0-9]))
+"lines ending in a number or with string 'dog', 'truck', or 'ring'",((.*)([0-9]))|((dog)|(truck)|(ring))
+lines that have 'dog' or 6 or more letters,"((.*dog.*)|([A-Za-z])){6,}"
+lines starting with capital letter not preceding lower-case letter,(([A-Z])(.*)).*(~([a-z])).*
+lines ending in only zero or more of a lower-case letter,(.*)(([a-z])*)
+"lines containing number or lower-case letter, 6 or more times","(.*([0-9])|([a-z]).*){6,}"
+"lines without the string 'zoo', with any amount before a capital letter",(~((dog)*)).*([A-Z]).*
+"lines with a letter, character, and vowel",.*([A-Za-z])&(.)&([AEIOUaeiou]).*
+lines with capital letter after a vowel,([AEIOUaeiou]).*([A-Z]).*
+at least once a capitol letter before the string 'dog',([A-Z]).*((dog)+).*
+lines with a number before lower-case letter or character,([0-9]).*(([a-z])|(.)).*
+"lines containing words with the string 'truck', a vowel, and the string 'dog',",\b(dog)&(truck)&([AEIOUaeiou])\b
+"lines with a vowel, a letter, and a numeral before a lower case character",(([AEIOUaeiou])&([A-Za-z])&([0-9])).*([a-z]).*
+lines ending with a lower-case letter before a vowel in them,((.*)([a-z])).*([AEIOUaeiou]).*
+"lines starting with a capital followed by number, zero or more times",(([A-Z].*[0-9].*)(.*))*
+lines with 7 or more numbers,"([0-9]){7,}"
+lines ending with a vowel preceding a capital letter,(.*)([AEIOUaeiou].*[A-Z].*)
+lines with zero or more of the string 'dog' and number or string 'truck',(((dog)&([0-9]))|(truck))*
+lines that have no characters in them,~(.)
+"lines not having vowel, not a letter, and not the string 'dog'",~(([AEIOUaeiou])&([A-Za-z])&(dog))
+lines with the string 'dog' before 'truck' or a letter,(dog).*((truck)|([A-Za-z])).*
+lines with 4 or more letters before a character,"(([A-Za-z]){4,}).*(.).*"
+lines starting with a letter followed by the string 'dog',(\b[A-Za-z].*dog.*\b)(.*)
+lines with words and letters before a lower-case letter or a character,\b(([A-Za-z]).*([a-z]).*)|(.)\b
+"lines with a vowel preceded by a lower-case letter, a capital letter, and the string 'dog'",(([a-z])&([A-Z])&(dog)).*([AEIOUaeiou]).*
+lines containing a number and a lower-case letter followed by a vowel,(([0-9])&([a-z])).*([AEIOUaeiou]).*
+Lines containing words with a vowel or a captial letter,\b.*([AEIOUaeiou])|([A-Z]).*\b
+lines that have a number then ending with a lower case letter,((.*)([a-z])).*([0-9]).*
+lines containing a letter before the strings 'dog' or 'truck',.*([A-Za-z]).*((dog)|(truck)).*.*
+"lines with a vowel, capital letter, or number",.*([AEIOUaeiou])|([A-Z])|([0-9]).*
+lines not having a capital at least once before lower-case letter,~((([A-Z])+).*([a-z]).*)
+"lines containing words with a capital letter, a character, and 'dog'",\b([A-Z])&(.)&(dog)\b
+lines with a letter or number,(([A-Za-z])|([0-9]))*
+lines with a vowel before a number at least once,(([AEIOUaeiou])+).*([0-9]).*
+"lines not having lower-case letter, not a letter, and not the string 'dog'",~(([a-z])&([A-Za-z])&(dog))
+lines containing a letter after a vowel 6 or more times,"(([AEIOUaeiou]){6,}).*([A-Za-z]).*"
+lines containing the string 'dog' followed by a lower-case letter before the string 'truck' in them,(.*dog.*[a-z].*.*).*(truck).*
+"lines with a lower-case letter, string 'dog', or letter before the string 'truck'",(([a-z])|(dog)|([A-Za-z])).*(truck).*
+lines that have a number followed by a vowel or capital letter,([0-9]).*(([AEIOUaeiou])|([A-Z])).*
+lines containing both a lower-case letter and a letter preceding a character,(([a-z])&([A-Za-z])).*(.).*
+lines with a lower-case letter followed by the string 'dog' before a number in them,([a-z].*dog.*).*([0-9]).*
+lines starting with string 'dog' or number,((dog)|([0-9]))(.*)
+Lines not having a number or string 'dog' followed by letter,(~([0-9]))|(dog.*[A-Za-z].*)
+lines that open with words containing only a character,(\b.\b)(.*)
+lines with words with zero or more of a letter or number,\b([A-Za-z])|(([0-9])*)\b
+lines with a character before a letter and lower-case letter,(.).*(([A-Za-z])&([a-z])).*
+"lines with a lower-case letter, vowel, and string 'dog' before a number",(([a-z])&([AEIOUaeiou])&(dog)).*([0-9]).*
+lines with a character and vowel after a letter,([A-Za-z]).*((.)&([AEIOUaeiou])).*
+Items with 'dog' preceding 'truck' preceding a vowel.,(dog.*truck.*).*([AEIOUaeiou]).*
+"lines without words, a number, a vowel, or a letter.",(\b([0-9])|([AEIOUaeiou])|([A-Za-z])\b)*
+lines without a capital letter before the string 'dog',~((([A-Z])+).*(dog).*)
+lines with the string 'dog' before the strings 'truck' and 'ring' and a capital letter,(dog).*((truck)&(ring)&([A-Z])).*
+lines with words ending with a lower-case letter and character,\b((.*)([a-z]))&(.)\b
+lines with a capital and a number before string 'dog',(([A-Z])&([0-9])).*(dog).*
+lines with a lower-case letter before 'dog',~(\b([a-z]).*(dog).*\b)
+"lines that have two or more combinations consisting of the word ""dog"" followed by a capital letter","((dog){2,}).*([A-Z]).*"
+lines with letters before a lower-case letter,.*([A-Za-z]).*([a-z]).*.*
+"lines containing a lower-case letter, the string 'dog', the string 'truck', and the string 'ring'",([a-z]).*((dog)&(truck)&(ring)).*
+lines with the string 'dog' before words and a lower-case letter,(dog).*(\b([a-z])*\b).*
+"lines with string 'dog', 3 or more times or not vowel","((dog){3,})|(~([AEIOUaeiou]))"
+Items with a letter preceding 'dog' or 'truck'.,([A-Za-z]).*((dog)|(truck)).*
+lines containing lower case,.*[a-z].*
+two or more times lines should have a capital letter then a lower cased letter,"([A-Z].*[a-z].*){2,}"
+lines without 'dog' before a capital letter,(~(dog)).*([A-Z]).*
+"lines with the string 'dog', a letter, and a vowel",.*(dog)&([A-Za-z])&([AEIOUaeiou]).*
+lines with lower-case letter before string 'dog' at least once,([a-z]).*((dog)+).*
+lines containing 2 or more lower-case letters,"(.*[a-z].*){2,}"
+lines with less than 7 of the strings'dog' or 'truck,"((.*dog.*)|(truck)){7,}"
+"lines end with a capital letter and a character, then followed by the string 'dog'",((.*)([A-Z]))&(..*dog.*)
+lines starting in 4 or more of the string 'dog' or letter,"(((dog)|([A-Za-z]))(.*)){4,}"
+Lines 7 or more times with a character before a lower case letter,"((.){7,}).*([a-z]).*"
+lines not containing a vowel a character,~(.*([AEIOUaeiou])&(.).*)
+"lines having a number, a capital, and vowel before string 'dog'",(([0-9])&([A-Z])&([AEIOUaeiou])).*(dog).*
+lines starting with string 'dog' before 'truck' or 'ring',(((dog).*(truck).*)|(ring))(.*)
+lines that have three or more combinations that do not contain the word 'dog' or a vowel,"(~(dog))|(([AEIOUaeiou]){3,})"
+lines ending with 'dog' before a vowel or letter,((.*)(dog)).*(([AEIOUaeiou])|([A-Za-z])).*
+lines with a vowel at the end,(.*)([AEIOUaeiou])
+lines with a letter before 'dog' and 'truck',([A-Za-z].*dog.*).*(truck).*
+lines starting with the string 'dog' zero or more times followed by a character,((dog.*..*)*)(.*)
+"lines containing the string 'dog', a vowel, and the string 'truck' at least once",(\b(dog)&([AEIOUaeiou])&(truck)\b)+
+lines with 'dog' and capital letter before a letter,((dog)&([A-Z])).*(.*[A-Za-z].*).*
+"Before the string 'dog', lines have either a number, character, or capital letter.",(([0-9])|(.)|([A-Z])).*(dog).*
+"lines where, twice or more, a vowel is preceded by a letter","([A-Za-z].*[AEIOUaeiou].*){2,}"
+"lines containing a number, character, and string 'dog'",.*([0-9])&(.)&(dog).*
+lines without the string 'dog' or with string 'truck',(~(dog))|(.*truck.*)
+lines where a letter appears 5 or more times followed by a vowel,"(([A-Za-z]){5,}).*([AEIOUaeiou]).*"
+Items without an upper case letter preceding 'dog' and 'truck'.,(~([A-Z])).*((dog)&(truck)).*
+lines with a number before vowel,([0-9]).*(.*[AEIOUaeiou].*).*
+"lines with words that have a letter, a capital letter, and a lower-case letter",.*\b([A-Za-z])&([A-Z])&([a-z])\b.*
+"lines that do not start with a capital letter, at least 7 or more times","~((([A-Z])(.*)){7,})"
+lines with a capital or lower-case letter or string 'dog',.*([A-Z])|([a-z])|(dog).*
+lines with zero or more of a character before a number or capital letter,(..*[0-9].*)|(([A-Z])*)
+"Lines with either string 'dog', 'cat' or a capital",.*(dog)|(truck)|([A-Z]).*
+lines without the string 'dog' or a character before letter,(~(dog))|(..*[A-Za-z].*)
+lines with 3 or more of a letter before capital letter,"([A-Za-z]).*(([A-Z]){3,}).*"
+lines must have a capital letter followed by 'dog' in it,[A-Z].*dog.*
+lines with the string 'dog' and a letter before character,((dog)&([A-Za-z])).*(.).*
+"lines not having a letter, the string 'dog', or a number",~(([A-Za-z])&(dog)&([0-9]))
+lines starting with a vowel before number,(([AEIOUaeiou])(.*)).*([0-9]).*
+lines that end with a letter or a vowel,(.*)(([A-Za-z])|([AEIOUaeiou]))
+lines with words with ending with a letter before the string 'dog' in it,(\b(.*)([A-Za-z])\b).*(dog).*
+lines containing character before capital letter,.*(.).*([A-Z]).*.*
+lines with words with a capital letter and a character in it,\b([A-Z])&(.)\b
+"lines ending with character and a capital, zero or more times",((.*)(.))&(([A-Z])*)
+lines containing a lower-case letter before 7 or more capital letters,"([a-z]).*(([A-Z]){7,}).*"
+lines with words and a capital letter before a number,\b(([A-Z])*).*([0-9]).*\b
+lines with a capital letter occuring before a number followed by a lower case letter,([A-Z]).*([0-9].*[a-z].*).*
+lines having a character and a vowel,(.).*(.*[AEIOUaeiou].*).*
+lines stating with 4 or more letters or the string 'dog',"((([A-Za-z]){4,})|(dog))(.*)"
+lines containing a letter before a vowel preceding a lower-case letter,([A-Za-z]).*([AEIOUaeiou].*[a-z].*).*
+"lines with words, string 'dog', capital letter, character",\b(dog)&([A-Z])&(.)\b
+lines not having a capital letter 'dog',~((([A-Z])+)&(dog))
+lines with letter or a number,.*([0-9])|([A-Za-z]).*
+"Lines with a capital letter, a vowel, or a lower-case letter, before 'dog'.",(dog).*(([A-Z])|([AEIOUaeiou])|([a-z])).*
+Items with a vowel or numeral at least seven times.,"(([0-9])|([AEIOUaeiou])){7,}"
+lines with zero or more of the string 'dog' and 'truck' and a number or the string 'ring',(((dog)&(truck)&([0-9]))|(ring))*
+Items with 'dog' preceding a vowel preceding a numeral.,(.*dog.*).*([AEIOUaeiou].*[0-9].*).*
+lines with words ending in 4 or more of the string 'dog',"\b(.*)((dog){4,})\b"
+lines with a capital before string 'dog' and lower-case letter,([A-Z]).*((dog)&([a-z])).*
+"lines having a vowel, a lower-case letter, and the string 'dog' prior to the string 'truck'",(([AEIOUaeiou])&([a-z])&(dog)).*(truck).*
+lines starting in the string 'dog' before a capital letter and string 'truck',((dog)(.*)).*(([A-Z])&(truck)).*
+"lines that do not contain a number, a vowel, or the string 'dog'",~(([0-9])|(dog)|([AEIOUaeiou]))
+lines ending in lower-case letter after a letter and the string 'dog',((.*)([A-Za-z])).*(([a-z])&(dog)).*
+"lines containing the string 'dog', a character, a letter, and a lower-case letter",(dog).*((.)&([A-Za-z])&([a-z])).*
+lines with the 4 or more strings 'dog' and 'truck' or number,"(((dog)&(truck))|([0-9])){4,}"
+"lines that contain one of these - the word 'dog', a lower-case letter, or a character - followed by the word 'truck'",((dog)|([a-z])|(.)).*(truck).*
+lines that end with two or more characters or the word 'dog' two or more times,"((.*)((.)|(dog))){2,}"
+lines with capital letter followed by number before string 'dog',([A-Z].*[0-9].*).*(dog).*
+lines beging with a number preceded by the string 'dog',(dog.*[0-9].*)(.*)
+Items with a small letter or 'dog' preceding an upper case letter.,(([a-z])|(dog)).*([A-Z]).*
+lines with words that contain only a character and the string 'dog' in them,\b(.)&(dog)\b
+lines with a letter and a vowel after a character,(.).*(([A-Za-z])&([AEIOUaeiou])).*
+Items with a vowel or an upper case letter or 'dog'.,.*(dog)|([A-Z])|([AEIOUaeiou]).*
+any line with a character followed by a vowel at least once,(..*[AEIOUaeiou].*)*
+"lines with a lower-case letter or string 'dog', number, and letter",.*([a-z])|((dog)&([0-9])&([A-Za-z])).*
+"lines that do not contain the string 'dog', a number, or a vowel",~((dog)&([0-9])&([AEIOUaeiou]))
+Items with a small letter or letter at least twice.,"(([a-z])|([A-Za-z])){2,}"
+"Items with a vowel, a small letter, and a number.",.*([0-9])&([a-z])&([AEIOUaeiou]).*
+"lines with 'dog', a vowel, or a number that comes prior to a letter",((dog)|([AEIOUaeiou])|([0-9])).*([A-Za-z]).*
+Items with words containing just 'dog' at least five times.,"(\bdog\b){5,}"
+"lines with a number followed by a vowel, at least 6 times","([0-9]).*(([AEIOUaeiou]){6,}).*"
+lines ending in the string 'dog' or 'truck' before a number,((.*)(dog))|((truck).*([0-9]).*)
+lines that contain words with a number or a vowel,\b([AEIOUaeiou])|([0-9])\b
+"lines with a letter, vowel, and string 'dog' before string 'truck;",(([A-Za-z])&([AEIOUaeiou])&(dog)).*(truck).*
+lines with a number or 1 or more characters,(([0-9])|(.))+
+lines with a letter and character before capital letter,(([A-Za-z])&(.)).*([A-Z]).*
+lines starting with words and a character,(\b.*..*\b)(.*)
+lines with two words that don't have a letter,"\b~(([A-Za-z]){2,})\b"
+lines not containing a letter and the string 'dog' 1 or more times,(~([A-Za-z]))&((dog)+)
+"lines containing string 'dog', zero or more times or character",.*((dog)*)|(.).*
+lines with 3 or more words and lower-case letter,"\b.*([a-z]){3,}.*\b"
+lines containing a letter which then have the 'dog' string prior to a vowel,([A-Za-z].*dog.*).*([AEIOUaeiou]).*
+"lines with either a letter, a character, or the string 'dog' followed by the string 'truck'",(([A-Za-z])|(.)|(dog)).*(truck).*
+"Lines need to have either a lower-case letter, a number, or a letter before the string 'dog'",(([0-9])|([a-z])|([A-Za-z])).*(dog).*
+lines with words and zero or more of the string 'dog' and letter,(\b(dog)&([A-Za-z])\b)*
+"lines containing a character followed by string 'dog', 3 or more times","(.*..*dog.*.*){3,}"
+"lines with the string 'dog', vowel, and character before string 'truck'",((dog)&([AEIOUaeiou])&(.)).*(truck).*
+lines not ending in a letter before number,(~((.*)([A-Za-z]))).*([0-9]).*
+Items with an upper case letter preceding 'dog' preceding a character.,([A-Z].*dog.*).*(.).*
+lines with a letter and 0 or more capital letters,([A-Za-z]).*(([A-Z])*).*
+"lines having a vowel, string 'dog', and string 'truck' before string 'ring'",(([AEIOUaeiou])&(dog)&(truck)).*(ring).*
+lines with words that end with a lower-case letter followed by the string 'dog',\b((.*)([a-z])).*(dog).*\b
+lines that start with word that does or doesn't have at least one lower-case letter,(\b([a-z])*\b)(.*)
+lines with zero or more of a letter before number,([A-Za-z].*[0-9].*)*
+lines with the string 'dog' before 1 or more of the string 'truck',(dog).*((truck)+).*
+"lines not having lower-case letter, not a vowel, and not a number",~(([a-z])&([AEIOUaeiou])&([0-9]))
+"lines with string 'dog', 7 or more times before containing vowel","((dog){7,}).*(.*[AEIOUaeiou].*).*"
+"lines with string 'dog', 7 or more times before vowel and string 'truck'","((dog){7,}).*(([AEIOUaeiou])&(truck)).*"
+lines with vowel and letter before character or lower-case letter,(([AEIOUaeiou])&([A-Za-z])).*((.)|([a-z])).*
+lines with the string 'dog' and a letter before string 'dog',((dog)+)&([A-Za-z].*truck.*)
+"lines with a lower case, then a number and vowel",([a-z]).*(([0-9])&([AEIOUaeiou])).*
+lines containing only a letter at least zero times,(\b[A-Za-z]\b)*
+"lines containing the string 'dog', a capital letter, and a character",(dog.*[A-Z].*).*(.).*
+"lines with the string 'dog' or a character, zero or more times in them",((dog)|(.))*
+"lines that the the word ""dog"" followed by anything but a character",(dog).*(~(.)).*
+lines that contain a letter or begin with a vowel,(.*[A-Za-z].*)|(([AEIOUaeiou])(.*))
+lines with 5 or more of a character before letter,"(.).*(([A-Za-z]){5,}).*"
+lines without a letter or vowel before string 'dog',(~([A-Za-z]))|(([AEIOUaeiou]).*(dog).*)
+lines with words ending in string 'dog' or 'truck',\b(.*)((dog)|(truck))\b
+The string 'dog' in lines with words three times,"\b(dog){3,}\b"
+lines that have in them a number and also the 'dog' string,.*(dog)&([0-9]).*
+lines with words with string 'dog' before 'truck',\b.*dog.*truck.*.*\b
+"lines that do not contain a lower-case letter followed by a vowel, at least 6 times","~(([a-z].*[AEIOUaeiou].*){6,})"
+"lines containing words having a letter, a capital letter, as well as a number",\b([A-Za-z])&([A-Z])&([0-9])\b
+lines ending in words and with string 'dog' or a capital letter,(.*)(\b(dog)|([A-Z])\b)
+"Items without 'dog', a character, or a small letter.",~((dog)|([a-z])|(.))
+lines not containing string 'dog' at least once,.*~((dog)+).*
+Lines without the string 'dog' before a number.,~((dog).*([0-9]).*)
+not ending with a character at least 2 times,"~(((.*)(.)){2,})"
+"Lines containing the string dog, truck, ring, zero or more times.",(.*(dog)|(truck)|(ring).*)*
+"lines containing the string ""dog"" or a lower-case letter at least 3 times","((dog)|([a-z])){3,}"
+"lines that have a lower-case letter, the word ""dog', and any vowel",.*([a-z])&(dog)&([AEIOUaeiou]).*
+"lines containing a vowel, the string 'dog', a capital letter, and a lower-case letter",(([AEIOUaeiou])&(dog)&([A-Z])).*([a-z]).*
+lines with a vowel followed by a capital letter before a lower-case letter in them,([AEIOUaeiou].*[A-Z].*).*([a-z]).*
+lines ending with a lower-case letter,(.*)(.*([A-Za-z])&([a-z]).*)
+lines without a vowel ending in number,(~([AEIOUaeiou]))&((.*)([0-9]))
+lines not starting in a character,~(((.)(.*))+)
+six or more times in lines use a character before the string 'dog',"(..*dog.*){6,}"
+lines with words with a lower-case letter before a vowel in them,\b([a-z]).*([AEIOUaeiou]).*\b
+"lines that contain a vowel followed by a character, at least 4 times","([AEIOUaeiou].*..*){4,}"
+line with 3 or more of a capital letter before the string 'dog',"([A-Z].*dog.*){3,}"
+"lines with words that contain a lower-case letter, a number, or a vowel",\b([a-z])|([0-9])|([AEIOUaeiou])\b
+"lines with a capital letter followed by a lower-case letter, greater than or equal to zero times",([A-Z].*[a-z].*)*
+"lines containing either a capital, vowel, or letter",.*([A-Z])|([AEIOUaeiou])|([A-Za-z]).*
+lines with the string 'dog' before a number or letter,(dog).*(([0-9])&([A-Z])&([a-z])).*
+lines that have a capital letter or a letter zero or more times,(([A-Za-z])|([A-Z]))*
+lines not having a vowel and string 'dog' followed by string 'truck',(~([AEIOUaeiou]))&(dog.*truck.*)
+"lines that contain a capital letter followed by a vowel, at least twice","([A-Z].*[AEIOUaeiou].*){2,}"
+lines ending with the string 'dog' before a lower-case letter,(dog).*(.*(.*)([a-z]).*).*
+lines with the string 'dog' or 'truck or a lower-case letter before a number,((dog)|([a-z])|(truck)).*([A-Za-z]).*
+lines without a capital before lower-case letter,.*(~([A-Z])).*([a-z]).*.*
+"Lines that contain a vowel, character, or capital letter",.*([AEIOUaeiou])|(.)|([A-Z]).*
+"lines containing character, letter, and vowel",.*(.)&([A-Za-z])&([AEIOUaeiou]).*
+lines with a capital letter before string 'dog' or number,(([A-Z]).*(dog).*)|(([0-9])+)
+lines with a lower-case letter preceding a number 1 or more times,([a-z].*[0-9].*)+
+Items with a vowel or 'dog' preceding a character.,(([AEIOUaeiou])|(dog)).*(.).*
+lines with the string 'dog' before a number before string 'truck',.*(dog).*([0-9].*truck.*).*.*
+"lines with a lower-case letter before a number,occurring 4 or more times","([a-z]).*(([0-9]){4,}).*"
+"lines which are not ending with the string 'dog', 4 or more times","~(((.*)(dog)){4,})"
+lines ending with the string 'dog' and the string 'truck',(.*)(((dog)+)|(truck))
+lines with words and string 'dog' or with string 'truck',\b(dog)|(.*truck.*)\b
+"lines with words that include a letter, the string 'dog', or a lower-case letter",\b(dog)|([a-z])|([A-Za-z])\b
+"at least three times, lines with a capital letter before a number","(([A-Z]){3,}).*([0-9]).*"
+lines ending with a letter more than once,"((.*)([A-Za-z])){2,}"
+lines with a letter not being the string 'dog',(([A-Za-z])*)|(~(dog))
+lines which are starting with the string 'dog' or ending with the string 'truck',.*(dog)|([AEIOUaeiou])|([0-9]).*
+lines in which a vowel is preceded by either a number or a letter that's lower-case,(([0-9])|([a-z])).*([AEIOUaeiou]).*
+Items with a letter preceding 'dog' at least four times.,"([A-Za-z].*dog.*){4,}"
+lines with a letter before a character at least once,(([A-Za-z])+).*(.).*
+lines with zero or more of a letter before a vowel,([A-Za-z].*[AEIOUaeiou].*)*
+lines with words ending with a number before letter,\b((.*)([0-9])).*([A-Za-z]).*\b
+lines with vowel before a letter,([AEIOUaeiou]).*(.*[A-Za-z].*).*
+lines with at least one lower-case letter followed by a letter,([a-z].*[A-Za-z].*)+
+lines which are containing a character followed by a capital letter,.*..*[A-Z].*.*
+lines with the string 'dog' at least 2 times with 'truck',"((dog){2,})&(.*truck.*)"
+lines with a vowel or characters before the string 'dog',(([AEIOUaeiou])|(.)).*(.*dog.*).*
+Items without a starting vowel.,~((([AEIOUaeiou])*)(.*))
+"Items with a small letter, twice or more before an upper case letter.","(([a-z]){2,}).*([A-Z]).*"
+Items with a numeral or 'dog' preceding a character.,(([0-9])|(dog)).*(.).*
+"lines with words with either a letter, a capital , or lower-case letter",\b([A-Za-z])|([A-Z])|([a-z])\b
+"Items with a letter preceding a vowel, an upper case letter, and 'dog'.",([A-Za-z]).*(([AEIOUaeiou])&(dog)&([A-Z])).*
+lines that contain the string 'dog' occur 6 or more times before the string 'truck',".*((dog){6,}).*(truck).*.*"
+Multiple lines that contain a lower-case letter followed by a character which is not a number,([a-z]).*(~([0-9])).*
+lines containing words having a lower-case letter once or more with the string 'dog',\b(([a-z])+)|(dog)\b
+"lines with words the string 'dog', 'truck' and a letter",\b(dog)&(truck)&([A-Za-z])\b
+lines with 2 or more of the string 'dog' ending in a character,"((dog){2,})|((.*)(.))"
+lines starting with a character preceding a letter,(\b..*[A-Za-z].*\b)(.*)
+"lines that contain a lower-case letter, a number, or the string 'dog'",.*(dog)|([a-z])|([0-9]).*
+lines that contain the string 'dog' at least once and end with a capital letter,((dog)+)&((.*)([A-Z]))
+"lines with words, a character, number, and a vowel",\b(.)&([0-9])&([AEIOUaeiou])\b
+lines beginning with a number or a vowel preceding the string 'dog',(([0-9])|(([AEIOUaeiou]).*(dog).*))(.*)
+"lines with words with capital letter before string 'dog', zero or more times",\b([A-Z]).*((dog)*).*\b
+Items with a character preceding an upper case letter at least twice.,"(.).*(([A-Z]){2,}).*"
+"Lines containing 'dog', 'truck', or 'ring' before a character.",.*((dog)|(truck)|(ring)).*(.).*.*
+lines with the string 'dog' or 'truck' and 'ring',.*((dog)|(truck))&(ring).*
+"lines with numbers before a lower-case letter, a vowel, or a character",([0-9]).*(([a-z])&([AEIOUaeiou])&(.)).*
+'dog' at least once with 'truck' before a number,((dog)+)&((truck).*([0-9]).*)
+"lines containing the string ""dog"" preceded by a lower-case letter and a capital letter",(([a-z])&([A-Z])).*(dog).*
+'dog' in the line 7 times or more,".*(dog){7,}.*"
+"lines containing the string ""dog"" or a number followed by a vowel",((dog)|([AEIOUaeiou])).*([0-9]).*
+"lines having a number string 'dog', 'truck' before character",((dog)&([0-9])&(truck)).*(.).*
+lines with words and 4 lower-case letters,"\b([a-z]){4,}\b"
+lines with a number or starting in zero or more of the string 'dog',(([0-9])|((dog)(.*)))*
+lines ending with words having the string 'dog' at least 1 time,(.*)(\b(dog)+\b)
+"lines with words, lower-case letter, the string 'dog', and a number",\b([a-z])&(dog)&([0-9])\b
+lines with 'dog' before a number and 'truck',\b((dog).*([0-9]).*)&(truck)\b
+lines with lower-case letter before not containing character,([a-z]).*(~(.*..*)).*
+lines with a vowel 4 times,"(([A-Za-z])|([AEIOUaeiou])){4,}"
+Items beginning with a character which precedes an upper case letter.,((.)(.*)).*([A-Z]).*
+lines ending with a lower-case letter followed by a number in them,(.*)([a-z].*[0-9].*)
+lines with an upper-case letter preceding a character twice or more,"([A-Z]).*((.){2,}).*"
+"lines with a letter before a vowel, string 'dog', or lower-case letter",([A-Za-z]).*(([AEIOUaeiou])&(dog)&([a-z])).*
+"lines with character, 3 or more times before letter","((.){3,}).*([A-Za-z]).*"
+lines with 'dog' before a letter 3 times,"(.*(dog).*([A-Za-z]).*.*){3,}"
+lines without a vowel or with a lower-case letter,(~([AEIOUaeiou]))|(.*[a-z].*)
+lines without the string 'dog' or with a number,~((dog)|(.*[0-9].*))
+lines with words with a character,\b(.*..*)+\b
+lines with words and a letter,(\b([A-Za-z])|([A-Z])|([a-z])\b)+
+lines ending capital letter after a vowel,((.*)([AEIOUaeiou])).*([A-Z]).*
+"lines which are containing either the string 'dog', a capital letter, or a character",.*(dog)|([A-Z])|(.).*
+lines with at least 6 vowels before a lower-case letter,"([AEIOUaeiou]).*(([a-z]){6,}).*"
+"lines with words that don't have a capital, 6 or more times","(\b~([A-Z])\b){6,}"
+lines with words with a character followed by a letter,(\b..*[A-Za-z].*\b)+
+"lines containing the word ""dog"", a letter, and the word ""truck"" with a vowel before",((dog)&([A-Za-z])&([AEIOUaeiou])).*(truck).*
+"lines with vowel, zero or more times before containing string 'dog'",(([AEIOUaeiou])*).*(.*dog.*).*
+lines with 4 or more of a capital letter or number,"(([A-Z])|([0-9])){4,}"
+Items with an upper case letter at least one time preceding a small letter.,(([A-Z])+).*([a-z]).*
+lines which are containing the string 'dog' before the string 'truck' at least once,(.*dog.*).*((truck)+).*
+"Lines with a number, a capital letter, or a vowel after the string 'dog'",(dog).*(([0-9])|([A-Z])|([AEIOUaeiou])).*
+"lines with string 'dog', a vowel, and letter",.*(dog)&([AEIOUaeiou])&([A-Za-z]).*
+Identify lines that contain a lower-case letter and end with the string 'dog',([a-z]).*((.*)(dog)).*
+Vowel followed by a capital letter.,[AEIOUaeiou].*[A-Z].*
+"lines ending with letter or lower-case letter, 2 or more times","(.*)((([A-Za-z])|([a-z])){2,})"
+"Items with 'dog', a character, or a vowel.",.*([AEIOUaeiou])|(.)|(dog).*
+"lines with words with ending with character, 7 or more times","(\b(.*)(.)\b){7,}"
+"lines containing ""dog"" and ""truck"" in sequence, and then a lower-case letter.",(dog.*truck.*).*([a-z]).*
+lines starting with 'dog' or with a number.,(.*[0-9].*)|((dog)(.*))
+Items terminating with a character at least five times.,"((.*)(.)){5,}"
+"lines with a number before lower-case letter, string 'dog', and letter",([0-9]).*(([a-z])&(dog)&([A-Za-z])).*
+"lines that contain a capital letter followed by a letter, or the strings 'dog' and 'truck'",([A-Z].*[A-Za-z].*)|((dog)&(truck))
+lines containing ending with the string 'dog' or a character in them,.*(.*)((dog)|(.)).*
+lines ending with a vowel,(.*)(\b.*[AEIOUaeiou].*\b)
+lines with a capital before vowel or string 'dog',([A-Z]).*(([AEIOUaeiou])|(dog)).*
+lines with a capital letter then a number and no 'dog',([A-Z].*[0-9].*)&(~(dog))
+lines with a letter before string 'dog' and a capital letter before character,([A-Za-z].*dog.*)&(([A-Z]).*(.).*)
+lines with only 1 or more of a vowel or lower-case letter,(([AEIOUaeiou])|([a-z]))+
+lines with only a letter,.*([a-z])|([A-Za-z]).*
+lines with words and zero or more of a lower-case letter,\b(.*[a-z].*)*\b
+"lines that end with the string 'dog' followed by a lower-case letter, at least one time",((.*)(dog.*[a-z].*))+
+lines with the strings 'dog' before 'truck' before a letter,(dog.*truck.*).*([A-Za-z]).*
+"lines having a character, capital letter, and string 'dog' before number",((.)&([A-Z])&(dog)).*([0-9]).*
+"lines with a character and the string 'dog', the string 'truck', or the string 'ring'",(.*..*)&((dog)|(truck)|(ring))
+lines with a capital letter before string 'dog' followed by lower-case letter,([A-Z]).*(dog.*[a-z].*).*
+lines with words ending with a letter at least 6 times,"\b(.*)(([A-Za-z]){6,})\b"
+"lines with number before either string 'dog', a vowel, or string 'truck'",([0-9]).*((dog)|([AEIOUaeiou])|(truck)).*
+Lines with words a long with a vowel or the string 'dog' before any Lower case letter,(\b([AEIOUaeiou])|(dog)\b).*([a-z]).*
+lines without the string 'dog' or truck' or a character,~((dog)|(.)|(truck))
+Items beginning with a vowel.,(([AEIOUaeiou])(.*))*
+lines with 'dog' or a character,\b(dog)|(.)\b
+lines with words and 3 or more of the string 'dog' with string 'truck',"\b((dog){3,})&(truck)\b"
+lines without a lower-case letter and the strings 'dog' or 'truck',.*(([a-z])&(dog))|(truck).*
+"lines that have the 'dog' string in them, and also an upper-case letter prior to the ;truck' string, as well as a character",((dog)&(.)&([A-Z])).*(truck).*
+lines ending with string 'dog' or letter followed by a capital,((.*)(dog))|([A-Za-z].*[A-Z].*)
+Lines that begin with a capitalized letter.,([A-Z])(.*)
+"lines containing letter, character, vowel before the string 'dog'",(([A-Za-z])&(.)&([AEIOUaeiou])).*(dog).*
+lines that start with 6 or more instances of the string 'dog',"((dog)(.*)){6,}"
+"lines that have either 'dog', a capital letter, or 'truck' followed by a letter",((dog)|([A-Z])|(truck)).*([A-Za-z]).*
+lines starting in zero or more of a number or string 'dog',((([0-9])|(dog))(.*))*
+lines with the string 'dog' with the string 'truck',((dog)|(.*truck.*))+
+lines with words that contain only string 'dog' and lower-case letter,\b(dog)&([a-z])\b
+"lines with words, the string 'dog', a capital letter, and vowel",\b(dog)&([A-Z])&([AEIOUaeiou])\b
+lines where there is one instance of a letter preceding a capital letter,(.*[A-Za-z].*[A-Z].*.*)+
+lines with or without a character before either the string 'dog' or a lower-case letter,(((.).*(dog).*)|([a-z]))*
+"Items with a numeral, a vowel, or a letter preceding 'dog'.",(([A-Za-z])|([AEIOUaeiou])|([0-9])).*(dog).*
+'Dog' before a lower-case letter,((dog)(.*)).*([a-z]).*
+Items with 'dog' preceding a character preceding an upper case letter.,(dog.*..*).*(.*[A-Z].*).*
+"lines with the string 'dog', 'truck or 'ring' before a capital letter",((dog)|(truck)|(ring)).*([A-Z]).*
+lines with zero or more characters without a number,((.)*)|(~([0-9]))
+lines not starting in the string 'dog' or character,((~(dog))|(.))(.*)
+lines without either a capital letter or a vowel,~((([A-Z])|([AEIOUaeiou]))+)
+"lines which are ending with words with either a character, a number, or a lower-case letter",(.*)(\b(.)|([0-9])|([a-z])\b)
+lines containing a vowel and at least one character,((.)+)&(.*[AEIOUaeiou].*)
+"lines with words having a lower-case letter, a character with a letter",\b([a-z])&(.)&([A-Za-z])\b
+lines ending with string 'dog' and vowel or character,(.*)(((dog)&([AEIOUaeiou]))|(.))
+Lines that don't end with a letter,~((.*)(.*[A-Za-z].*))
+lines that have a letter and a capital letter before the vowel,(([A-Za-z])&([A-Z])).*([AEIOUaeiou]).*
+Items with a character preceding a numeral at least four times.,"(..*[0-9].*){4,}"
+Items beginnig with an upper case letter preceding a character.,(([A-Z])(.*)).*(.).*
+Items with a any letter preceding 'dog'.,(([A-Z])|([a-z])).*(dog).*
+lines with a number or vowel,(([0-9])|([AEIOUaeiou]))+
+"lines having either lower-case letter, capital letter, or string 'dog' before vowel",(([a-z])|([A-Z])|(dog)).*([AEIOUaeiou]).*
+lines containing a letter followed by a vowel as well as the string 'dog',([A-Za-z]).*(([AEIOUaeiou])&(dog)).*
+lines with character preceding a vowel,((.).*([AEIOUaeiou]).*)&((dog)*)
+Lines with vowel and string 'dog' before a capital letter,(([AEIOUaeiou])&(dog)).*([A-Z]).*
+lines with the string 'dog' four times before a number,"((dog){4,}).*([0-9]).*"
+"lines starting with the string 'dog' and 'truck', at least 7 times","((dog)(.*))&((truck){7,})"
+"lines including a character, a capital letter, and a number",.*(.)&([A-Z])&([0-9]).*
+Items with a letter preceding a small letter preceding an upper case letter.,([A-Za-z].*[a-z].*).*([A-Z]).*
+lines with 2 or more characters or letters,"((.)|([A-Za-z])){2,}"
+lines starting with a number or 'dog',(([0-9])|(dog))(.*)
+lines with a character before a lower-case letter or string 'dog',((.)+).*(([a-z])|(dog)).*
+"lines ending with words, not a letter",(.*)(\b~([A-Za-z])\b)
+lines with a lower-case letter in them followed by a letter before the string 'dog',([a-z].*[A-Za-z].*).*(dog).*
+lines without the string 'dog' before 'truck' without string 'ring',~(((dog).*(truck).*)&(ring))
+lines not ending with 'dog' before a letter,(~((.*)(dog))).*([A-Za-z]).*
+"lines with a capital letter, vowel, and the string 'dog' before string 'truck'",(([A-Z])&([AEIOUaeiou])&(dog)).*(truck).*
+lines containing words with the string 'dog' followed by a vowel in it,.*\bdog.*[AEIOUaeiou].*\b.*
+A line with a capital letter at the end,~((.*)([a-z]))
+lines with 6 or more vowels or letteres,".*(([AEIOUaeiou])|([A-Za-z])){6,}.*"
+lines ending in the string 'dog' with a vowel,((.*)(dog)).*(.*[AEIOUaeiou].*).*
+lines not having string 'dog' before string 'truck' followed by letter,~((dog).*(truck.*[A-Za-z].*).*)
+lines with 7 or more characters or the string 'dog' followed by a lower-case letter,"((.){7,})|(dog.*[a-z].*)"
+lines that have either 'dog' or a lower-case or capital letter,\b(dog)|([a-z])|([A-Z])\b
+lines that start with at least one character before a vowel,(((.)+)(.*)).*([AEIOUaeiou]).*
+"lines with the string 'dog', a lower-case letter, and capital letter before the string 'truck'",((dog)&([a-z])&([A-Z])).*(truck).*
+"lines with a vowel followed by the strings 'dog', 'truck', and a letter",([AEIOUaeiou]).*((dog)&(truck)&([A-Za-z])).*
+lines starting with string 'dog' at least once before string 'truck',(((dog)+)(.*)).*(truck).*
+"lines having a lower-case letter, the string 'dog', or the string 'truck' preceding a character",(([a-z])|(dog)|(truck)).*(.).*
+"lines with a character, a capital letter, the string ""dog,"" and a letter, in order",((.).*([A-Z]).*)&(dog.*[A-Za-z].*)
+lines with 5 or more capital letters before a letter,"(([A-Z]){5,}).*([A-Za-z]).*"
+lines with a lower-case letter after a character and a capital letter,((.)&([A-Z])).*([a-z]).*
+lines with words containing a number before a character,\b([0-9]).*(.).*\b
+lines with a capital letter before string 'dog' then a vowel,([A-Z].*dog.*).*([AEIOUaeiou]).*
+lines starting with a letter and containing a character,(.*..*)&(([A-Za-z])(.*))
+"lines containing either a vowel, a character, or a number",\b([AEIOUaeiou])|(.)|([0-9])\b
+lines that contain only a number,[0-9]
+lines with 6 or more of a character before a capital letter,"(..*[A-Z].*){6,}"
+lines with a lower-case letter before non string 'dog',(([a-z])+).*(~(dog)).*
+"lines with a lower-case letter before a number and vowel, 2 times or more","([a-z].*[0-9].*)&(([AEIOUaeiou]){2,})"
+lines with a letter or character and a lower-case letter,(.*[A-Za-z].*)|((.)&([a-z]))
+lines with a vowel 2 times before a number,"(([AEIOUaeiou]){2,}).*([0-9]).*"
+lines without a letter and string 'dog',.*(~([A-Za-z]))&(dog).*
+Items with a character preceding a letter at least six times.,"(..*[A-Za-z].*){6,}"
+Only the lines not containing the string 'dog' or 'truck'.,~((dog)|(truck))
+lines beginning with the string 'dog' preceding a letter or number,((dog.*[A-Za-z].*)|([0-9]))(.*)
+"lines contains the string 'dog', a character, or a capital letter at least 6 times","(\b(dog)|(.)|([A-Z])\b){6,}"
+lines with a capital letter after a number at least 5 times,"([0-9].*[A-Z].*){5,}"
+lines with a vowel at least once before a capital letter in them,(([AEIOUaeiou])+).*([A-Z]).*
+lines with at least one occurrence of a capital letter before a number,([A-Z]).*(([0-9])+).*
+lines without a lower-case letter just before a character,.*~(([a-z]).*(.).*).*
+lines with capital letter followed by character before vowel,([A-Z].*..*).*([AEIOUaeiou]).*
+all lines,~(([a-z])|(([0-9])*))
+lines which are ending with a number and containing the string 'dog',((.*)([0-9]))&(.*dog.*)
+lines with a character before string 'dog' then a letter,(..*dog.*).*([A-Za-z]).*
+"lines which are not having a vowel, not a character, and not a lower-case letter",~(([AEIOUaeiou])&(.)&([a-z]))
+lines that has the string 'dog' or a vowel before the string 'truck',(([AEIOUaeiou])|(dog)).*(truck).*
+lines containing string 'dog' or starting with a capital,.*(dog)|(([A-Z])(.*)).*
+Items with a small letter preceding a nonletter or character.,([a-z]).*(~(([A-Za-z])|(.))).*
+lines that have a letter or a number followed by the string 'dog',(([A-Za-z])|([0-9])).*(dog).*
+"lines containing the string 'dog', 2 or more times",".*(.*)((dog){2,}).*"
+lines with a vowel and string 'dog' before a character,(([AEIOUaeiou])&(dog)).*(.).*
+lines that ends with words containing a capital letter or a letter,(.*)((.*[A-Z].*)|([A-Za-z]))
+"lines starting with lower-case letter before ""dog"", ""truck"", and ""ring""",(([a-z])(.*)).*((dog)&(truck)&(ring)).*
+lines without a number before string 'dog',.*~([0-9].*dog.*).*
+lines letters followed by a character,[A-Za-z].*..*
+lines which contain a vowel and a letter,.*([AEIOUaeiou])&([A-Za-z]).*
+lines containing words with a capital letter or ending with a vowel,\b([A-Z])|((.*)([AEIOUaeiou]))\b
+lines that have a number after which there is an upper-case letter,[0-9].*[A-Z].*
+"lines that contain a letter followed by a vowel, zero or more times",(([A-Za-z])*).*([AEIOUaeiou]).*
+lines with 4 or more of the string 'dog' ending in vowel,"((dog){4,}).*((.*)([AEIOUaeiou])).*"
+lines with 6 or more lower-case letters followed by a letter,"\b(([a-z]){6,}).*([A-Za-z]).*\b"
+lines with a character or the string 'dog' or 'truck before a lower-case letter,((.)|(dog)|(truck)).*([a-z]).*
+lines with a number before a character ending with a lower-case letter,([0-9].*..*)&((.*)([a-z]))
+lines with words not having a lower-case letter before the string 'dog',\b(~([a-z])).*(dog).*\b
+lines with the string 'dog' and a character before a capital letter in them,((dog)&(.)).*([A-Z]).*
+line with words containing a vowel or lower-case letter,\b([AEIOUaeiou])|([a-z])\b
+lines that contain the string 'dog' at least once or end with the string 'truck',((dog)+)|((.*)(truck))
+lines with a character or starting in capital letter,(.*..*)|(([A-Z])(.*))
+Items with a numeral preceding an upper case letter.,([0-9]).*(([A-Z])*).*
+"lines containing the string 'dog', a lower-case letter, or a number",\b(dog)|([a-z])|([0-9])\b
+"lines with the string 'dog' before either the string 'truck', a letter, or a vowel in them",(dog).*((truck)|([A-Za-z])|([AEIOUaeiou])).*
+lines without a letter,.*~([A-Za-z]).*
+lines starting with the string 'dog' or the string 'truck' at least once in them,(((dog)|(truck))(.*))+
+lines with a letter,(([a-z])+)|(.*[A-Z].*)
+lines with a vowel before a capital letter then string 'dog',(([AEIOUaeiou].*[A-Z].*)(.*)).*(dog).*
+"lines containing a capital letter, a vowel, and the string 'dog'",\b([A-Z])&([AEIOUaeiou])&(dog)\b
+lines with a letter before a lower-case letter or string 'dog',(([A-Za-z])+).*(([a-z])|(dog)).*
+lines not having string 'dog' and not a vowel or capital letter,~(((dog)&([AEIOUaeiou]))|([A-Z]))
+Lines without a vowel before the string 'dog',~(([AEIOUaeiou]).*(dog).*)
+lines with 2 or more of a letter before a capital letter,"([A-Za-z].*[A-Z].*){2,}"
+Items with 'dog,((dog)*)&(.*truck.*)
+"lines without a number, lower-case letter, or string 'dog'",~(([0-9])&([a-z])&(dog))
+"lines containing a lower-case letter or string 'dog', 3 or more times","(.*([a-z])|(dog).*){3,}"
+lines with 'dog' and a number before 'truck' once,((dog)&([0-9])).*((truck)+).*
+The lines that contain a letter coming before the string 'dog' at least 2 times,"([A-Za-z]).*((dog){2,}).*"
+"lines with words that contain a character or a letter, at least twice","\b((.)|([A-Za-z])){2,}\b"
+lines with a letter and number before vowel,(.*[A-Za-z].*)&([0-9].*[AEIOUaeiou].*)
+Items with a vowel preceding a terminating character.,([AEIOUaeiou]).*((.*)(.)).*
+"Items with 'truck', a letter, and 'dog' preceding a numeral.",((dog)&([A-Za-z])&(truck)).*([0-9]).*
+lines with string 'dog' at least once and containing a number,((dog)+)&(.*[0-9].*)
+"lines starting with a number, zero times or more",(([0-9])(.*))*
+lines with words and a number with the string 'dog' and a vowel,\b([0-9])&(dog)&([AEIOUaeiou])\b
+lines with words that contain only a letter,\b([A-Za-z])+\b
+"lines not containing letter, 5 or more times","~(.*([A-Za-z]){5,}.*)"
+"lines with character, 7 or more times and not lower-case letter","((.){7,})&(~([a-z]))"
+lines with a vowel and string 'dog' before string 'truck' or a capital letter,(([AEIOUaeiou])&(dog)).*((truck)|([A-Z])).*
+"lines with a number before string 'dog', lower-case letter, or character",([0-9]).*((dog)|([a-z])|(.)).*
+Likes with a lower case letter followed by the string 'dog' and beginning with 'truck',([a-z].*dog.*)&((truck)(.*))
+lines starting with not a character or a capital,((~(.))|([A-Z]))(.*)
+lines with a capital vowel 'dog',([A-Z]).*(([AEIOUaeiou])&(dog)&([A-Za-z])).*
+lines with 6 or more of a vowel or string 'dog' before a capital letter,"(([AEIOUaeiou])|(dog.*[A-Z].*)){6,}"
+lines with a number or a lower-case letter at least once in it,(([0-9])|([a-z]))+
+lines ending in a letter,(.*)(([A-Za-z])|([a-z]))
+lines with the string 'dog' coming zero or more times before a letter,((dog)*).*([A-Za-z]).*
+"lines not containing a lower-case letter, capital letter, or the string 'dog'",~(([a-z])|([A-Z])|(dog))
+lines starting with a letter string 'dog' or a number,((([A-Za-z])&(dog))|([0-9]))(.*)
+"lines containing either a character, the string 'dog', or a number in them",.*(.)|(dog)|([0-9]).*
+Items with a vowel and a numeral preceding a character.,(([0-9])&([AEIOUaeiou])).*(.).*
+lines ends with a numbers,(.*)(.*[0-9].*)
+"lines containing a number after the string 'dog', the string 'truck', and a character",((dog)&(truck)&(.)).*([0-9]).*
+Lines with less than 7 capital letters,"~(([A-Z]){7,})"
+lines containing a letter as well as a vowel followed by a character,(([A-Za-z])&([AEIOUaeiou])).*(.).*
+lines containing a capital letter followed by a vowel,[A-Z].*[AEIOUaeiou].*
+"lines containing containing only character, 6 or more times","(.*..*){6,}"
+lines that do not contain a lower-case letter or begin with a letter,(~([a-z]))|(([A-Za-z])(.*))
+"lines with a vowel before a capital letter, or the strings 'dog' and 'truck'",([AEIOUaeiou]).*(([A-Z])|(dog)|(truck)).*
+Items with 'dog' or a letter preceding a numeral.,(([A-Za-z])|(dog)).*([0-9]).*
+lines which have both a character and also a letter,.*(.)&([A-Za-z]).*
+"Items with words contating 'dog', truck', and a vowel.",\b(dog)&(truck)&([AEIOUaeiou])\b
+lines ending in a lower-case letter or starting in capital letter,(.*)(([a-z])|(([A-Z])(.*)))
+lines with a letter or a number followed by a capital letter,(([A-Za-z])|([0-9].*[A-Z].*))+
+"lines with the string 'dog', vowel, and lower-case letter before number",((dog)&([AEIOUaeiou])&([a-z])).*([0-9]).*
+"lines with the following before the string 'truck' : a number, a vowel, string 'dog'",(([0-9])&([AEIOUaeiou])&(dog)).*(truck).*
+lines with the string 'dog' before a letter or without string 'truck',(dog.*[A-Za-z].*)|(~(truck))
+Lines with a vowel after a number or a capital letter,(([0-9])&([A-Z])).*([AEIOUaeiou]).*
+lines with at least 6 numbers before a vowel,"(([0-9]){6,}).*([AEIOUaeiou]).*"
+lines starting with 'dog' or a capital letter,\b((dog)|([A-Z]))(.*)\b
+lines with 'dog' or 'truck' before a character,((dog)|(truck)).*((.)*).*
+lines ending in words with a character and letter,(.*)(\b(.)&([A-Za-z])\b)
+lines with 7 or more of the strings 'dog' before 'truck',"(dog).*((truck){7,}).*"
+lines with number before ending with character,([0-9]).*((.*)(.)).*
+Zero lines with a lower-case letter before the string 'dog',([a-z]).*((dog)*).*
+Items without a vowel or 'dog' or small letter.,~(([AEIOUaeiou])|(dog)|([a-z]))
+lines that do not have a number followed by a capital letter at least zero times,~(([0-9].*[A-Z].*)*)
+"lines with words that contain a character, letter, and a capital",\b.*(.)&([A-Za-z])&([A-Z]).*\b
+Lines having the string 'dog' before a letter followed by a character,(dog).*([A-Za-z].*..*).*
+lines with a vowel and a character preceding the string 'dog',(.*[AEIOUaeiou].*)&((.).*(dog).*)
+lines wherein 5 or more times it contains words with an uppercase letter,"\b([A-Z]){5,}\b"
+"lines without a number, a capital letter, or the string ""dog""",~(([0-9])|(dog)|([A-Z]))
+lines with 5 or more capital letters before the string 'dog',"(([A-Z]){5,}).*(dog).*"
+lines that have the string 'ring' followed by the strings 'dog' and 'truck' and a letter,(([A-Za-z])&(dog)&(truck)).*(ring).*
+lines that include 'dog' plus a numeral plus any character,.*(.)&([0-9])&(dog).*
+lines with a number before 'dog',(([0-9])+).*((.*)(dog)).*
+Items with words beginning with a vowel at least one time.,(\b([AEIOUaeiou])(.*)\b)+
+Items terminating with a small letter preceding an upper case letter.,(.*)([a-z].*[A-Z].*)
+"lines which have the string 'dog', 6 or more times before a number or a lower-case letter","((dog){6,}).*(([0-9])|([a-z])).*"
+lines with the string 'dog' before string 'truck' followed by string 'ring',(dog).*(truck.*ring.*).*
+"lines with a number after the string 'dog', the string 'truck', and a vowel",((dog)&(truck)&([AEIOUaeiou])).*([0-9]).*
+lines that do not end with the string 'dog' followed by a vowel,~(((.*)(dog)).*([AEIOUaeiou]).*)
+"Items with words containing a numeral, a vowel, or a character.",\b(.)|([0-9])|([AEIOUaeiou])\b
+lines having capital letters and the string 'dog' before characters or a lower-case letter,(([A-Z])&(dog)).*((.)|([a-z])).*
+Lines that contain any character that are then followed by the string 'dog',(.).*(dog).*
+lines with a number before vowel then string 'dog',([0-9]).*([AEIOUaeiou].*dog.*).*
+lines with a capital letter before string 'dog' or lower-case letter and character,([A-Z].*dog.*)|(([a-z])&(.))
+lines with vowel before string 'dog' or starting with string 'truck',(([AEIOUaeiou]).*(dog).*)|((truck)(.*))
+lines with the string 'dog' and 'truck' and lower-case letter before a capital letter,((dog)&(truck)&([a-z])).*([A-Z]).*
+Items with a vowel preceding a small letter or character.,([AEIOUaeiou]).*(([a-z])|(.)).*
+"lines having a capital letter, the string 'dog', and a letter",.*([A-Z])&(dog)&([A-Za-z]).*
+"lines with number or letter, 2 or more times","(([0-9])|([A-Za-z])){2,}"
+lines with a vowel and a lower-case letter before a capital letter iin them,(([AEIOUaeiou])&([a-z])).*([A-Z]).*
+"lines with lower-case letter and letter before string 'dog', 3 or more times","(([a-z])&([A-Za-z])).*((dog){3,}).*"
+lines ending with the string 'dog',(([0-9])*)&((.*)(dog))
+lines which do not contain a vowel or the strings 'truck' or 'dog',~((dog)|([AEIOUaeiou])|(truck))
+lines with words and without a vowel before number,\b~(([AEIOUaeiou]).*([0-9]).*)\b
+lines with the string 'dog' followed by a number occurring 3 or more times,"(dog.*[0-9].*){3,}"
+"lines with a number before string 'dog', 7 or more times","([0-9]).*((dog){7,}).*"
+lines that have a letter after a capital letter or vowel,(([A-Z])|([AEIOUaeiou])).*([A-Za-z]).*
+lines with number at least once before a capital,(([0-9])+).*([A-Z]).*
+lines with a letter or vowel at least 2 times,"(([A-Za-z])|([AEIOUaeiou])){2,}"
+lines with words with a letter and string 'dog' before string 'truck',\b([A-Za-z])&(dog.*truck.*)\b
+lines with words starting with a capital followed by string 'dog',\b([A-Z].*dog.*)(.*)\b
+lines without the word 'dog; or an upper-case letter or any alphabet character,~(([A-Za-z])|(dog)|([A-Z]))
+Items with an upper case letter preceding 'dog' at least seven times.,"([A-Z]).*((dog){7,}).*"
+lines containing a capital letter followed by a number,\b[A-Z].*[0-9].*\b
+"lines with words that contain only the string 'dog', 2 or more times in them","(\bdog\b){2,}"
+"lines containing the string 'dog', a capital letter, or a lower-case letter",\b(dog)|([A-Z])|([a-z])\b
+lines without the string 'dog' and letter before a lower-case letter,(~(dog))&([A-Za-z].*[a-z].*)
+lines with 'dog' followed by 6 or more capital letters,"(.*dog.*).*(([A-Z]){6,}).*"
+lines with a capital letter before string 'dog' or letter,([A-Z]).*((dog)|([A-Za-z])).*
+lines which don't contain just a number,~([0-9])
+"lines containing 0 or more of the string 'dog', before a number or the string 'truck'",((dog)*).*(([0-9])|(truck)).*
+"lines without characters, lower-case letters, or the string 'dog'",~((.)&(dog)&([a-z]))
+lines with a vowel before a number,.*[AEIOUaeiou].*[0-9].*.*
+lines with words not beginning with the string 'dog',\b~((dog)(.*))\b
+lines with less than 6 characters or with a lower-case letter,"~(((.){6,})|([a-z]))"
+"lines that do not contain the string 'dog', the string 'truck', or a character",~((dog)&(truck)&(.))
+"lines ending with string 'dog' or capital letter, 4 or more times","(.*)(((dog)|([A-Z])){4,})"
+lines with a capital letter does or doesn't follow a character,((.)*).*([A-Z]).*
+lines with capital letter after vowels,([AEIOUaeiou]).*(~([a-z])).*
+lines with vowel or string 'dog' before lower-case letter,(([AEIOUaeiou])|(dog)).*([a-z]).*
+lines containing words starting with a letter,.*\b([A-Za-z])(.*)\b.*
+lines containing words starting with a capital letter before the string 'dog',(\b([A-Z])(.*)\b).*(dog).*
+lines that have either a letter before a capitial letter or the string 'dog;,((dog)|([0-9])|([A-Za-z])).*([A-Z]).*
+"lines which have a vowel, and one of the following before the vowel: the string 'dog', a number, or a letter",(([0-9])|([A-Za-z])|(dog)).*([AEIOUaeiou]).*
+lines with words with the string 'dog' and a letter,\b.*(dog)&([A-Za-z]).*\b
+lives containing five or more combinations of a number before a vowel,"([0-9]).*(([AEIOUaeiou]){5,}).*"
+"lines having either a number, letter, or vowel before lower-case letter",(([0-9])|([A-Za-z])|([AEIOUaeiou])).*([a-z]).*
+"lines with words that contain a character, a capital letter, or the string 'dog'",\b(.)|(dog)|([A-Z])\b
+lines that have a character preceding the word 'dog' followed by a capital letter,(.).*(dog.*[A-Z].*).*
+"lines containing a vowel, a number, and a character",\b([AEIOUaeiou])&([0-9])&(.)\b
+"Items with either 'dog', a numeral, or a character in front of a vowel.",((.)|(dog)|([0-9])).*([AEIOUaeiou]).*
+lines having words containing the string 'dog' followed by a vowel or a letter,\b((dog).*([AEIOUaeiou]).*)|([A-Za-z])\b
+lines with a character and capital letter before a number,((.)&([A-Z])).*(.*[0-9].*).*
+"lines containing the string 'dog' followed by a vowel, a letter, and the string 'truck'",(dog).*(([AEIOUaeiou])&([A-Za-z])&(truck)).*
+"lines with words ending with string 'dog', 6 or more times","\b((.*)(dog)){6,}\b"
+lines with words and lower-case letter or the string 'dog' before 'truck',\b([a-z])|(dog.*truck.*)\b
+lines with words with string 'dog' and number,\b(dog)&(.*[0-9].*)\b
+"lines with words with the string 'dog', 'truck', or 'ring' before a character",\b((dog)|(truck)|(ring)).*(.).*\b
+lines that end with words that have a number followed by a character,(.*)(\b([0-9]).*(.).*\b)
+"lines with a number followed by the string 'dog', 4 or more times In it","([0-9].*dog.*){4,}"
+"lines containing a capital, letter, and character",.*([A-Z])&([A-Za-z])&(.).*
+lines with a lower-case letter and string 'dog',.*([a-z])&([A-Za-z])&(dog).*
+lines containing the string 'dog' before a lower-case letter or a capital letter,(dog).*(([a-z])|([A-Z])).*
+lines with 5 or more letters before a number,"(([A-Za-z]){5,}).*([0-9]).*"
+lines that being with either a letter or character,(([A-Za-z])|(.))(.*)
+lines with a number before the string 'dog' followed by the string 'truck' in them,([0-9]).*(dog.*truck.*).*
+lines ending in number or capital letter,(.*)((([0-9])+)|([A-Z]))
+lines with a letter and starting in a vowel,(([A-Za-z])+)&(([AEIOUaeiou])(.*))
+"lines with words that contain a lower-case letter, the string 'dog', or a vowel",\b([a-z])|(dog)|([AEIOUaeiou])\b
+Items with a letter at least six times prior to 'dog'.,"(([A-Za-z]){6,}).*(dog).*"
+"lines without a letter, capital letter, or a number",~(([A-Za-z])&([A-Z])&([0-9]))
+lines do not start with 4 or more of the string 'dog',"~(((dog){4,})(.*))"
+a vowel must come before a lower case letter and must have string 'dog',((dog)|([a-z])).*([AEIOUaeiou]).*
+the string 'dog' followed by the string 'truck' or a vowel appears zero or more times,((dog.*truck.*)|([AEIOUaeiou]))*
+lines that contain words that begin with a vowel and the string 'dog',(\b([AEIOUaeiou])&(dog)\b)(.*)
+lines with a capital letter before number,(.*[A-Z].*).*([0-9]).*
+lines with the string 'dog' or a vowel and with the string 'truck',((dog)|([AEIOUaeiou])).*(truck).*
+lines with a letter before a lower-case letter,([A-Za-z]).*(.*~([a-z]).*).*
+"lines without 'dog', 'truck', or 'ring' before 'lake'",~(((dog)|(truck)|(ring)).*(lake).*)
+lines with a character 6 times before a letter,"((.){6,}).*([A-Za-z]).*"
+lines with a lower-case letter before string 'dog' or 'truck',.*([a-z].*dog.*)|(truck).*
+lines that do not contain the string 'dog' following a character,~(\b..*dog.*\b)
+lines containing words that have a vowel before a character,\b([AEIOUaeiou]).*(.).*\b
+lines with a number before string 'dog' or 'truck' or a character,([0-9]).*((dog)|(.)|(truck)).*
+lines starting with the string 'dog' followed by 1 or more lower-case letters,((dog.*[a-z].*)(.*))+
+lines with words and 4 or more characters,"\b(.*..*){4,}\b"
+"lines that have a character or end with a vowel, a minimum of one time",((.)|((.*)([AEIOUaeiou])))+
+lines with words and string 'dog' or 'truck',\b((dog)|(truck))+\b
+lines with words before a character then capital letter,\b([AEIOUaeiou].*..*).*([A-Z]).*\b
+lines with a vowel,.*[AEIOUaeiou].*
+"lines with lower-case letter, zero or more times before letter",(([a-z])*).*([A-Za-z]).*
+lines not starting with a character 4 times,"~(((.)(.*)){4,})"
+lines with the string 'dog' and vowel or string 'truck',(.*dog.*)&(([AEIOUaeiou])|(truck))
+lines without a lower-case letter before the string 'dog',(~([a-z])).*((dog)+).*
+lines do not start with the string 'dog' nor the string 'truck',~(((dog)(.*))&(truck))
+lines with 4 or more of a letter before a lower-case letter,"([A-Za-z].*[a-z].*){4,}"
+lines without not having a character with string 'dog',(~(.))|(.*dog.*)
+"Items with words containing an upper case letter, a character, and 'dog'.",\b([A-Z])&(dog)&(.)\b
+lines with a lower-case letter,~(.*([a-z])+.*)
+Items with a numeral preceding a character at least six times.,"([0-9]).*((.){6,}).*"
+"Items without a numeral, a letter, or 'dog'.",~((dog)|([0-9])|([A-Za-z]))
+"lines that do not contain a character, a number, or the string 'dog'",~((.)&([0-9])&(dog))
+lines that have the word 'dog' at least four times,".*\b(dog){4,}\b.*"
+"lines with letter, 3 or more times and containing a number","(([A-Za-z]){3,})&(.*[0-9].*)"
+lines ending with the string 'dog' preceded by an uppercase letter,((.*)([A-Z])).*(dog).*
+lines that contain five or more combinations consisting of the word 'dog' followed by the word 'truck',"(dog).*((truck){5,}).*"
+lines with 'dog' or no letter,((dog)+)|(~([A-Za-z]))
+"lines with a capital, a number, before a vowel",(([A-Z])|([0-9])).*([AEIOUaeiou]).*
+lines containing a character preceding the string 'dog' or preceding a vowel,(.).*((dog)|([AEIOUaeiou])).*
+lines ending with the string 'dog' and characters,((.*)(dog))&((.)*)
+lines which are not having a lower-case letter before ending with a number,(~([a-z])).*((.*)([0-9])).*
+"lines containing a number, the word ""dog"", and the word ""truck"" before a vowel",(([0-9])&(dog)&([AEIOUaeiou])).*(truck).*
+"lines with string 'dog' before string 'truck', string 'ring', and a letter",(dog).*((truck)&(ring)&([A-Za-z])).*
+"Lines with a small letter before a word containing a capital, as well as a number",([a-z]).*(\b([A-Z])&([0-9])&([AEIOUaeiou])\b).*
+"lines with words and a number, vowel, or the string 'dog'",\b([0-9])|([AEIOUaeiou])|(dog)\b
+Items with a small letter preceding 'dog' at least thrice.,"([a-z].*dog.*){3,}"
+lines not having letter and ending with lower-case letter,(~([A-Za-z]))&((.*)([a-z]))
+lines with a character before the string 'dog' and 'truck' and lower-case letter,(.).*((dog)&([a-z])&(truck)).*
+lines with a lower-case letter or number,(([a-z])|([0-9]))(.*)
+lines that do not contain words with a vowel followed by a letter,~(\b[AEIOUaeiou].*[A-Za-z].*\b)
+If the line starts with a vowel before the string 'dog',(([AEIOUaeiou])(.*)).*(dog).*
+"Items with words containing a small letter, a vowel, and a numeral.",\b([AEIOUaeiou])&([a-z])&([0-9])\b
+"lines containing a character, a capital letter, and a number",((.)&([A-Z])).*([0-9]).*
+Items terminating with 'dog' preceding a letter.,(.*)(dog.*[A-Za-z].*)
+lines with a number or character before vowel,(([0-9])|(.)).*([AEIOUaeiou]).*
+"lines containing either letter, vowel, or string 'dog'",.*([A-Za-z])|([AEIOUaeiou])|(dog).*
+Items without an upper case letter at least one time.,~(([A-Z])+)
+lines end with 6 or more characters,"((.*)(.)){6,}"
+lines with the string 'dog' ending by a character,~((.*)(dog.*..*))
+lines not ending in a letter,~(((.*)([A-Za-z]))+)
+lines not starting in string 'dog' with string 'truck',~((dog.*truck.*)(.*))
+"lines starting with character followed by string 'dog', 5 or more times","((..*dog.*){5,})(.*)"
+these lines with words that should contain only a vowel at least once,(\b[AEIOUaeiou]\b)+
+"lines with the string 'dog', a capital letter, or the string 'truck'",.*(dog)|([A-Z])|(truck).*
+"lines without a lower-case letter, number, or string 'dog'",~(([a-z])|([0-9])|(dog))
+lines that contain a character at least twice and does not contain the string 'dog',"((.){2,})&(~(dog))"
+lines which are not having a capital letter before containing a letter,(~([A-Z])).*(.*[A-Za-z].*).*
+"lines containing string 'dog', string 'truck', and a character",.*(dog)&(truck)&(.).*
+lines containing a capital letter or a vowel at least 1 or more times,(([A-Z])|([AEIOUaeiou]))+
+"lines with vowel, 6 or more times before character","(([AEIOUaeiou]){6,}).*(.).*"
+lines starting in 2 or more characters,"((.)(.*)){2,}"
+"lines with string 'dog', zero or more times and starting with a capital",((dog)*)&(([A-Z])(.*))
+lines that contain six or more vowels or 'dog',"((dog)|([AEIOUaeiou])){6,}"
+lines with a character at least 5 times before a number,"((.){5,}).*([0-9]).*"
+lines with a number followed by a capital letter and the string 'dog',([0-9].*[A-Z].*).*(dog).*
+lines with string 'dog' before string 'truck' followed by lower-case letter,(dog).*(truck.*[a-z].*).*
+"lines without a capital letter, a lower-case letter, or a character",~(([A-Z])|([a-z])|(.))
+lines not ending in string 'dog' before a capital letter,~(((.*)(dog)).*([A-Z]).*)
+"lines with a capital letter, the string 'dog', or a lower-case letter preceding the string 'truck'",(([A-Z])|(dog)|([a-z])).*(truck).*
+lines containing only a letter,.*([A-Za-z])*.*
+"lines with a character, capital letter, and vowel",.*(.)&([A-Z])&([AEIOUaeiou]).*
+"lines without the string 'dog' lower-case letter, and a capital letter",~((dog)&([a-z])&([A-Z]))
+lines with words that contain a character or a vowel followed by the string 'dog',\b((.)|([AEIOUaeiou]))&(dog)\b
+lines with the string 'dog' before a capital letter before string 'truck',(dog.*[A-Z].*).*(truck).*
+lines containing a capital letter or a number at least 7 times,"(([A-Z])|([0-9])){7,}"
+"lines with a character, 4 or more times or string 'dog', string 'truck', and vowel","((.){4,})|((dog)&(truck)&([AEIOUaeiou]))"
+lines with a lower-case letter followed by a letter,([a-z].*[A-Za-z].*).*([0-9]).*
+lines which contain a vowel at least 7 or more times before a lower-case letter,"(([AEIOUaeiou]){7,}).*([a-z]).*"
+lines containing a vowel preceding a number,[AEIOUaeiou].*[0-9].*
+lines with 'dog' not before a character,((dog)*).*(~(.)).*
+Items with a vowel preceding a numeral.,([AEIOUaeiou]).*(([0-9])*).*
+"lines with a capital letter or the string 'dog', 4 or more times in them","(([A-Z])|(dog)){4,}"
+lines with words with starting with a number before a capital letter in them,\b(([0-9])(.*)).*([A-Z]).*\b
+lower-case letter before a character 6 or more times,"(([a-z]){6,}).*(.).*"
+lines with a character and string 'dog' before number,((.)&(dog)).*([0-9]).*
+"Items with an upper case letter, a numeral, or a character.",.*([A-Z])|(.)|([0-9]).*
+"lines containing the string 'dog' after a lower-case letter, a capital letter, and a character",(([a-z])&([A-Z])&(.)).*(dog).*
+"lines starting with capital letter, 5 or more times","(([A-Z])(.*)){5,}"
+"lines which are containing a letter, the string 'dog', and a number",.*([A-Za-z])&(dog)&([0-9]).*
+lines that do not start with a character or the string 'dog',~(((dog)(.*))&(.))
+lines with 3 or more of the string 'dog' with string 'truck' before a character,"((dog){3,})&(truck.*..*)"
+lines with a letter followed by a number and a capital letter,([A-Za-z]).*(([0-9])&([A-Z])).*
+lines with a capital letter after a vowel at least 6 times,"([AEIOUaeiou]).*(([A-Z]){6,}).*"
+lines having a capital letter and the string 'dog',(.*([A-Z])&(dog).*)+
+lines with 3 or more of a lower-case letter before character,"([a-z]).*((.){3,}).*"
+lines with string 'dog' and string 'truck' or string 'ring' at least once,(((dog)&(truck))|(ring))+
+lines ending with a character,.*(.*)(.).*
+lines with words with a number then 'dog',\b[0-9].*dog.*\b
+lines starting with the string 'dog' and having the string 'truck',((dog)(.*))&(.*truck.*)
+lines not containing only string 'dog' and not a number,~((dog)&([0-9]))
+"Lines with words with lower case letter, vowel, and the string 'dog' at least once",(\b([a-z])&([AEIOUaeiou])&(dog)\b)+
+lines with words with zero or more of string 'dog' with the string 'truck',\b((dog)*)&(truck)\b
+line with letters starting with the string 'dog',(.*[A-Za-z].*)|((dog)(.*))
+lines containing at least 7 vowels or characters,"(([AEIOUaeiou])|(.)){7,}"
+"Lines with the string 'dog' before a vowel, a letter, or a character.",(dog).*(([AEIOUaeiou])|([A-Za-z])|(.)).*
+lines not ending in a vowel or letter,~((.*)(([AEIOUaeiou])|([A-Za-z])))
+lines containing a lowercase letter and number preceding a character,(([a-z])&([0-9])).*(.).*
+Items terminating with 'dog' preceding 'truck'.,((.*)(dog.*truck.*))*
+lines that contain a number followed by a lower-case letter or the string 'dog',.*([0-9].*[a-z].*)|(dog).*
+lines that contain a lower-case letter and the string 'dog' followed by a letter,(([a-z])&(dog)).*([A-Za-z]).*
+lines with a capital letter or number,.*([A-Z])|([0-9]).*
+lines with 'dog' followed by a lower-case letter.,(dog.*[A-Za-z].*)|(.*[a-z].*)
+Items with words containing 'dog' and a vowel preceding a numeral.,\b(dog)&([AEIOUaeiou].*[0-9].*)\b
+Items with a numeral preceding a letter or small letter.,([0-9]).*(([A-Za-z])&([a-z])).*
+"lines with a vowel after a capital letter, the string 'dog', or a character",(([A-Z])|(dog)|(.)).*([AEIOUaeiou]).*
+Items with a numeral preceding a letter.,(([0-9])*).*([A-Za-z]).*
+"lines starting with either string 'dog', string 'truck', or string 'ring' or a number",(((dog)|(truck)|(ring))|([0-9]))(.*)
+lines with words ending with a lower-case letter,\b(.*)([a-z])\b
+Lines containing 'dog' or a letter.,.*(dog)|([A-Za-z]).*
+Items with a letter preceding a character and uppercase letter.,([A-Za-z]).*((.)&([A-Z])).*
+lines with a letter before capital letter then number,([A-Za-z].*[A-Z].*).*([0-9]).*
+lines with words with character followed by letter,\b..*[A-Za-z].*\b
+"lines including a letter, a number, and the string 'dog'",.*([A-Za-z])&([0-9])&(dog).*
+lines that do not begin with either a character or a capital letter,~(((.)(.*))&([A-Z]))
+lines that have a character and a letter preceding a vowel,((.)&([A-Za-z])).*([AEIOUaeiou]).*
+lines that do not have a capital letter after a vowel,~(([AEIOUaeiou]).*([A-Z]).*)
+lines with the strings 'dog' and 'truck' before a character,((dog)&(truck)).*(.).*
+lines with less than 5 of the string 'dog',"~(.*(dog){5,}.*)"
+lines without a number or lower-case or capital letter,~(([0-9])|([a-z])|([A-Z]))
+lines with a lower-case letter following any other letter,[A-Za-z].*[a-z].*
+"lines without a capital letter, 3 or more times or the string 'dog'","~((([A-Z]){3,})|(dog))"
+Lines with 'dog' followed by a lower-case letter,(dog.*[a-z].*)+
+lines starting with a letter before lower-case letter,(([A-Za-z])(.*)).*(~([a-z])).*
+lines with a letter followed by 'dog' or a character,([A-Za-z]).*(.*(dog)|(.).*).*
+"lines having either a vowel, the string 'dog', or a lower-case letter coming before a character",(([AEIOUaeiou])|(dog)|([a-z])).*(.).*
+Items with a letter preceding 'dog' at least thrice.,"([A-Za-z]).*((dog){3,}).*"
+"lines with words with a lower-case letter or capital letter, 3 or more times","\b(([a-z])|([A-Z])){3,}\b"
+lines containing string 'dog' or vowel at least once,(.*(dog)|([AEIOUaeiou]).*)+
+"lines containing words hving a number, the string 'dog', as well as a vowel followed by a character",\b(([0-9])&(dog)&([AEIOUaeiou])).*(.).*\b
+lines with words and only a capital letter,\b.*[A-Z].*\b
+lines without a letter or string 'dog',~(([A-Za-z])|([a-z])|(dog))
+"lines with a lower-case letter, a character, and the string ""dog""",((dog)&([a-z])).*(.).*
+"lines without a vowel, character, or number",~(([AEIOUaeiou])|(.)|([0-9]))
+lines with a lower-case letter before a character,(([a-z])+).*(.).*
+lines without a lower-case letter or a character,~((([a-z])+)|(.))
+Items with a vowel or letter.,(([A-Za-z])|([AEIOUaeiou]))*
+lines ending with 'dog' or a number 3 times,"(.*)(((dog)|([0-9])){3,})"
+lines with a vowel or string 'dog' before a number and string 'truck' and 'ring',(([AEIOUaeiou])|(dog)).*(([0-9])&(truck)&(ring)).*
+"lines with a letter or a capital letter before either the string 'dog', a vowel, or the string 'truck' in them",(([A-Za-z])|([A-Z])).*((dog)|([AEIOUaeiou])|(truck)).*
+"lines with words with the string 'dog', a capital letter, and the string 'truck' in them",\b(dog)&([A-Z])&(truck)\b
+lines with a zero or more characters or the string 'dog' before letter,((.)*)|(dog.*[A-Za-z].*)
+"lines with the string 'dog' followed by a letter, a lower-case letter, or the string 'truck'",(dog).*(([A-Za-z])|([a-z])|(truck)).*
+lines with a character followed by not a capital letter,(.).*(~([A-Z])).*
+Items with a letter preceding 'dog' or an upper case letter.,([A-Za-z]).*((dog)|([A-Z])).*
+"lines do not contain a capital letter, a letter, nor the string 'dog'",~(([A-Z])|([A-Za-z])|(dog))
+lines with a letter followed by a vowel before the string 'dog' in iit,([A-Za-z].*[AEIOUaeiou].*).*(dog).*
+lines that do not contain a lowercase letter preceded by an uppercase letter,~([A-Z].*[a-z].*)
+"lines without a number, character, or capital letter",~(([0-9])|(.)|([A-Z]))
+lines with a lower-case letter 7 times before a capital,"(([a-z]){7,}).*([A-Z]).*"
+lines with string 'dog' before character or vowel,(dog).*((.)|([AEIOUaeiou])).*
+"lines without letters or the strings ""dog,"" ""truck,"" or ""ring""",~((dog)&((truck)&([A-Za-z])&(ring)))
+"lines containing at least one number or letter, or the string 'dog'",\b([0-9])|([A-Za-z])|(dog)\b
+"lines ending with string 'dog', zero",((.*)(dog))*
+lines containing words with a capital letter or a number at least 4 times,"(\b([A-Z])|([0-9])\b){4,}"
+lines starting with a letter with the string 'dog',([A-Za-z]).*(\b(dog)(.*)\b).*
+lines ending with a character before a vowel,.*(.*)(..*[AEIOUaeiou].*).*
+lines which are not containing only a number or a letter,~(([0-9])|([A-Za-z]))
+lines have to have at least one string 'dog' with a lower case letter,([a-z].*dog.*)+
+lines with zero or more of a string 'dog' and 'truck and a lower-case letter,(.*(dog)&([a-z])&(truck).*)*
+lines with a lower-case letter after a number,\b([0-9]).*([a-z]).*\b
+"lines not having a letter, a vowel, and not a lower-case",~(([A-Za-z])&([AEIOUaeiou])&([a-z]))
+"the string 'dog, a letter and a vowel appears before a character in the lines",((dog)&([A-Za-z])&([AEIOUaeiou])).*(.).*
+lines with a vowel before number or lower-case letter,([AEIOUaeiou]).*(([0-9])|([a-z])).*
+Items terminating with an upper case letter preceding a character.,((.*)([A-Z])).*(.).*
+lines that have a letter in lower-case coming after a character at least five times,"(.).*(([a-z]){5,}).*"
+"lines which are starting with the string 'dog' and the string 'truck', zero or more times",((dog)(.*))&((truck)*)
+"lines with vowel followed by number, 2 or more times","([AEIOUaeiou].*[0-9].*){2,}"
+lines with no vowel and 'dog',.*(~([AEIOUaeiou]))&(dog).*
+"lines with a number, string 'dog', or lower-case letter before a capital letter",(([0-9])|(dog)|([a-z])).*([A-Z]).*
+Lines with the string 'dog' or character at lease once,((dog)|(.))+
+string 'dog appears at least once and string 'truck' does not appear in the lines,((dog)+)&(~(truck))
+"lines having the string 'dog', a number, and a lower-case letter before a capital letter in them",((dog)&([0-9])&([a-z])).*([A-Z]).*
+lines with the string 'dog' before string 'truck' or letter,(dog).*((truck)|([a-z])|([A-Za-z])).*
+"lines with a character, vowel, or string 'dog'",.*(.)|([AEIOUaeiou])|(dog).*
+lines containing seven or more incidents of the string 'dog' preceding the string 'truck',"((dog.*truck.*){7,})(.*)"
+"lines that have words with a capital letter, a lower-case letter, and the string 'dog'",\b([A-Z])&([a-z])&(dog)\b
+"lines not having character, zero or more times before lower-case letter",~(((.)*).*([a-z]).*)
+Lines with capital letter have at least zero time.,([A-Z])*
+"lines that begin with the word 'dog' or a lower-case letter, at least four times","(((dog)(.*))|([a-z])){4,}"
+Identify lines that contain the string 'dog' then any letter repeated 7 times,"(dog.*[A-Za-z].*){7,}"
+"lines with the strings 'dog', and 'truck' with a capital letter before the string 'ring'",((dog)&(truck)&([A-Z])).*(ring).*
+lines with a character or the string 'dog' at least 7 times,".*((.)|(dog)){7,}.*"
+"lines containing either a number, a vowel, or a capital letter",\b([0-9])|([AEIOUaeiou])|([A-Z])\b
+lines with words with a capital and lower-case letter,(\b([A-Z])&([a-z])\b)*
+lines with words and zero or more of the string 'dog',(\b(dog)*\b).*(.).*
+"lines containing number, character, and a letter",.*([0-9])&(.)&([A-Za-z]).*
+lines that either have a letter in lower-case or a character preceded by a letter,(([a-z])|([A-Za-z])).*(.).*
+Lines without a capital letter followed by a letter,~([A-Z].*[A-Za-z].*)
+"lines ending with a character or a capital letter, 2 or more times in them","((.*)(.))|(([A-Z]){2,})"
+lines containing 5 or more of the string 'dog',"(\b(.*)(dog)\b){5,}"
+Before the string 'truck' there must be lines with the string 'dog' followed by a lower case letter.,(dog.*[a-z].*).*(truck).*
+"lines containing only letter, 3 or more times","(.*[A-Za-z].*){3,}"
+"lines with the string 'dog', 'truck' and a character before a lower-case letter",(dog).*(([a-z])|(truck)|(.)).*
+lines with an uppercase letter preceded by a vowel zero or more times,(([AEIOUaeiou])*).*([A-Z]).*
+lines with a character after a vowel at least once,(([AEIOUaeiou])+).*(.).*
+"lines with a character after a vowel, the string 'dog', or a number",(([AEIOUaeiou])|(dog)|([0-9])).*(.).*
+"lines with 'dog', 'truck', and a capital letter",.*(dog)&(truck)&([A-Z]).*
+"lines with a vowel followed by a capital letter, 6 or more times in them","([AEIOUaeiou].*[A-Z].*){6,}"
+Items with an upper case letter preceding a character.,([A-Z]).*((.)*).*
+lines that have 4 or more letters before a number,"(([A-Za-z]){4,}).*([0-9]).*"
+"lines with a capital letter, 6 or more times or a lower-case letter before the string 'dog' in them","(([A-Z]){6,})|(([a-z]).*(dog).*)"
+lines without words and only a vowel,~(\b[AEIOUaeiou]\b)
+lines with an uppercase or lowercase letter or a vowel,.*([A-Z])|([a-z])|([AEIOUaeiou]).*
+lines with words with string 'dog' and a number,\b(.*dog.*)&([0-9])\b
+lines ending in 6 or more of a character or lower-case letter,"((.*)((.)|([a-z]))){6,}"
+lines with a lower case letter after a number,([0-9].*[a-z].*)(.*)
+"lines that contain a capital letter, a lower-case letter, and a letter followed by the string 'dog'",(([A-Z])&([a-z])&([A-Za-z])).*(dog).*
+lines containing 7 or more of the string 'dog' or a character before the string 'truck',"((dog){7,})|((.).*(truck).*)"
+lines without a letter before the string 'dog',(~([A-Za-z])).*(dog).*
+lines ending with a lower-case letter 7 times,"(.*)(([a-z]){7,})"
+lines containing a number followed by the string 'dog' at least one time.,([0-9]).*((.*dog.*)+).*
+"lines containing a character followed by a number, 6 or more times","(.).*(([0-9]){6,}).*"
+lines ending with a vowel followed by a number or 'dog',(.*)(([AEIOUaeiou].*[0-9].*)|(dog))
+"lines which are having the string 'dog', a character, and a letter before a number",((dog)&(.)&([A-Za-z])).*([0-9]).*
+"lines which have an upper-case letter, the 'dog' string and also a vowel",.*([A-Z])&(dog)&([AEIOUaeiou]).*
+"lines having a letter, character, and string 'dog' before string 'truck'",(([A-Za-z])&(.)&(dog)).*(truck).*
+"lines not having a lower-case letter or the string 'dog', 6 or more times in them","~(([a-z])|((dog){6,}))"
+lines with a capital letter before a number and vowel,\b([A-Z].*[0-9].*)&([AEIOUaeiou])\b
+lines with words containing a character and a lowercase letter,\b(.)&([a-z])\b
+Items with a character preceding 'dog' preceding 'truck'.,(.).*(dog.*truck.*).*
+"lines which are having a capital letter, a vowel, and a character before a lower-case letter",(([A-Z])&([AEIOUaeiou])&(.)).*([a-z]).*
+"lines having a capital letter, a vowel and a number",(([A-Z])&([AEIOUaeiou])&([0-9])).*([A-Za-z]).*
+lines with a vowel before a letter at least once in them,([AEIOUaeiou]).*(([A-Za-z])+).*
+lines that begin with either a lower-case letter or a letter,(([a-z])|([A-Za-z]))(.*)
+lines with a vowel after the string 'dog' at least 5 times,"(dog).*(([AEIOUaeiou]){5,}).*"
+lines with a character followed by zero or more of the string 'dog',(..*dog.*)*
+lines ending with the string 'dog' before a letter,(.*(.*)(dog).*).*([A-Za-z]).*
+lines with lower-case letter before vowel or capital letter,([a-z]).*(([AEIOUaeiou])|([A-Z])).*
+"Items with any letter, at least six times.","(([A-Za-z])|([A-Z])){6,}"
+"Items with words containing an upper case letter, a character, or a vowel.",\b(.)|([AEIOUaeiou])|([A-Z])\b
+lines with a number before words with string 'dog',([0-9]).*(\b(dog)+\b).*
+lines with a letter or vowel before character,(([A-Za-z])|([AEIOUaeiou])).*(.).*
+"lines with words with either string 'dog', a letter, or a capital",\b(dog)|([A-Za-z])|([A-Z])\b
+lines that have words that do not have a capital letter followed by a character,\b~([A-Z].*..*)\b
+lines containing the string 'dog' 6 times or a capital letter 6 times,"((dog)|([A-Z])){6,}"
+"lines with a capital followed by character, 3 or more times","([A-Z].*..*){3,}"
+lines containing a letter or a number not followed by the string 'dog',(([A-Za-z])|([0-9])).*(~(dog)).*
+lines without a vowel or a number,~((([AEIOUaeiou])|([0-9]))*)
+lines which are containing a vowel and a letter at least once,(.*([AEIOUaeiou])&([A-Za-z]).*)+
+Lines that start with a letter and have 'dog',(([A-Za-z])(.*))&(.*dog.*)
+lines with a lowercase letter that does not precede the string 'dog',([a-z]).*(~(dog)).*
+"lines that have a vowel coming before a 'dog' string, a letter, and a character",([AEIOUaeiou]).*((.)&(dog)&([A-Za-z])).*
+lines with a capital letter then a lower-case letter and 'dog',([A-Z].*[a-z].*)&((dog)*)
+lines not having letter and starting with lower-case letter,(~([A-Za-z]))&(([a-z])(.*))
+"lines which are not containing only a letter, 5 or more times","~(([A-Za-z]){5,})"
+lines with a vowel followed by a capital letter and the string 'dog',([AEIOUaeiou]).*(([A-Z])&(dog)).*
+"Lines with a small letter before a number, ""dog"" or character",([a-z]).*(([0-9])|(dog)|(.)).*
+no capital letter or lower case letter in the lines,~(([a-z])&([A-Z]))
+lines that have a lower-case letter at the start,([a-z])(.*)
+"Items with 'dog' preceding a small letter, at least twice.","(dog.*[a-z].*){2,}"
+"lines without the 'dog' string present, as well as no letter and no vowel within",~((dog)&([A-Za-z])&([AEIOUaeiou]))
+"lines with the string 'dog', vowel or character before a letter",((dog)|([AEIOUaeiou])|(.)).*([A-Za-z]).*
+lines containing vowel or lowercase letter,.*([a-z])|([AEIOUaeiou]).*
+"lines not having character, a letter, or number",~((.)|([A-Za-z])|([0-9]))
+lines that doesn't contain 'dog' with a letter before a character,(~(dog))&([A-Za-z].*..*)
+lines that have a capital letter before 'dog' and end with a lower-case letter,([A-Z].*dog.*)&((.*)([a-z]))
+"lines which are containing ending with the string 'dog', 6 or more times",".*(.*)((dog){6,}).*"
+lines with or without a capital letter and a vowel before a character,(([A-Z])*)&([AEIOUaeiou].*..*)
+"Items with a small letter, 'dog', and a character preceding a vowel.",((.)&([a-z])&(dog)).*([AEIOUaeiou]).*
+"lines without a letter before a capital letter, zero or more times",~(([A-Za-z]).*(([A-Z])*).*)
+lines containing a lower-case letter once,(.*(.*)([a-z]).*)+
+"lines containing words, a letter, or character",.*\b([A-Za-z])|(.)\b.*
+lines with lower-case letter at least once and containing string 'dog',(([a-z])+)&(.*dog.*)
+lines not having string 'dog' or capital letter,~((dog)|([A-Z]))
+"lines not containing lower-case letter, 2 or more times","(.*~([a-z]).*){2,}"
+lines with a lower-case letter followed by a number before anything not being the string 'dog',([a-z].*[0-9].*).*(~(dog)).*
+Line with vowel or characters before number,(([AEIOUaeiou])|(.)).*([0-9]).*
+lines that have the word 'dog' followed by a character which is then followed by a letter,(..*[A-Za-z].*).*(dog).*
+"lines with letter or containing number, 4 or more times","(([A-Za-z])|(.*[0-9].*)){4,}"
+lines containing words having a character a letter and a number.,\b(.)&([A-Za-z])&([0-9])\b
+lines with the string 'truck' after the string 'dog' and a lower-case letter,((dog)&([a-z])).*(truck).*
+lines with 'dog' or a number 3 times,"((dog)|([0-9])){3,}"
+"lines containing the string 'dog' preceded by a vowel, character, and number",(([AEIOUaeiou])&(.)&([0-9])).*(dog).*
+"lines containing a letter, a vowel, and a number",(([A-Za-z])&([AEIOUaeiou])).*([0-9]).*
+"lines with words without a vowel, capital letter, or string 'dog'",\b~(([AEIOUaeiou])&([A-Z])&(dog))\b
+Lines that contain lower case letters and at least one character.,\b([a-z])&(.)\b
+"lines with capital letter before either vowel, string 'dog', or string 'truck'",([A-Z]).*(([AEIOUaeiou])|(dog)|(truck)).*
+"lines with words and a number, capital letter, and the string 'dog'",\b([0-9])&([A-Z])&(dog)\b
+"lines that contain word with a character or a capital letter, zero times or more",\b((.)|([A-Z]))*\b
+lines with a letter or 'dog' once,(([A-Za-z])|(dog)).*(([0-9])+).*
+lines containing a capital letter before at least one letter,([A-Z]).*((.*[A-Za-z].*)+).*
+lines with a lower case letter preceded by the string 'dog' and the string 'truck',((dog)&(truck)).*([a-z]).*
+lines with words without zero or more of a lower-case letter,\b~(([a-z])*)\b
+Items terminating with a small letter precedig 'dog'.,((.*)([a-z])).*(dog).*
+"lines with a lower-case letter, vowel, or character",.*([a-z])&([AEIOUaeiou])&(.).*
+"lines that contain a character and end with a capital letter, at least 4 times","((.){4,})&((.*)([A-Z]))"
+lines with words with only a capital letter or character,\b([A-Z])|(.)\b
+Lines without vowels or starting with the string 'dog',(~([AEIOUaeiou]))|((dog)(.*))
+lines starting with a number before lower-case letter,(([0-9])(.*)).*([a-z]).*
+at least six times have lines with a vowel followed by a number,"([AEIOUaeiou].*[0-9].*){6,}"
+"lines with string 'dog' before either string 'truck', a vowel, or string 'ring'",(dog).*((truck)|([AEIOUaeiou])|(ring)).*
+A number appears before a character and have the string 'dog' in the lines,(([0-9]).*(.).*)&(.*dog.*)
+lines that start with a vowel or 'dog' before 'truck',(([AEIOUaeiou])(.*))|((dog).*(truck).*)
+"lines which are containing a number and the string 'dog', zero or more times",(.*[0-9].*)&((dog)*)
+lines that have at least six occurrences of a lower-case letter following a capital letter,"([A-Z]).*(([a-z]){6,}).*"
+lines that have the string 'dog' followed by a vowel not being a capital letter,(dog.*[AEIOUaeiou].*)&(~([A-Z]))
+lines containing a vowel followed by a number or a letter,([AEIOUaeiou]).*(([0-9])|([A-Za-z])).*
+Items with any letter.,.*([A-Za-z])|([A-Z])|([a-z]).*
+Items with words containing a letter and vowel.,\b([AEIOUaeiou])&([A-Za-z])&([A-Z])\b
+"lines with letter, 7 or more times before number","(([A-Za-z]){7,}).*([0-9]).*"
+lines 5 or more times with a lower-case letter after a number,"([0-9]).*(([a-z]){5,}).*"
+"Items with a small letter, 'dog', and small letter preceding 'truck'.",(([0-9])&([a-z])&(dog)).*(truck).*
+lines with a vowel followed by character or letter,([AEIOUaeiou]).*((.)|([A-Za-z])).*
+lines with the string 'dog' before a character then the string 'truck',(dog).*(..*truck.*).*
+lines that have words with a character or a capital letter,\b([A-Z])|(.)\b
+lines with zero or more numbers or the string 'dog',(([0-9])|(dog))*
+lines with 2 or more of a letter before capital letter,"([A-Za-z]).*(([A-Z]){2,}).*"
+lines that do not have the string 'dog' nor the string 'truck',~((dog)&(truck))
+lines with a capital letter before a character,.*(([A-Z])+).*(.).*.*
+lines with capitalized words followed by a vowel,\b[A-Z].*[AEIOUaeiou].*\b
+Lines that do not have a character following a letter,~(([A-Za-z]).*(.).*)
+"lines with vowel, 3 or more times and containing a capital","(([AEIOUaeiou]){3,})&(.*[A-Z].*)"
+lines with a vowel or character,((.*[AEIOUaeiou].*)|(.))*
+lines with a vowel before letter,((.*[AEIOUaeiou].*)+).*([A-Za-z]).*
+lines with words with a character ending in letter,\b(.)&((.*)([A-Za-z]))\b
+lines that contain either the string 'dog' or a character,((.)|(dog))+
+lines with zero or more of a lower-case letter and number,(.*[a-z].*)&(([0-9])*)
+lines with 3 or more of the string 'dog',"(dog).*(([0-9]){3,}).*"
+lines with a number before the strings 'dog' or 'truck',([0-9]).*((dog)|(truck)).*
+lines with a letter before a number or the string 'dog',(([A-Za-z]).*([0-9]).*)|(.*dog.*)
+lines that do not end with a character at least zero times,~(((.*)(.))*)
+"lines that contain a lower-case letter, the strings 'truck' followed by 'ring', or the string 'dog'",((dog)&([a-z])&(truck)).*(ring).*
+lines not starting with at least 1 of the string 'dog',~(((dog)+)(.*))
+lines not containing the string 'dog' preceding a lower-case letter,~(dog.*[a-z].*)
+Items with words that have only 'dog'.,\b(dog)*\b
+lines with a number before the string 'dog' or 'truck',([0-9]).*(~((dog)|(truck))).*
+lines with string 'dog' without a number,(dog).*(.*~([0-9]).*).*
+lines not having string 'dog' followed by string 'truck' at least once,~((dog.*truck.*)+)
+"lines that do not have a lower-case letter, the string 'dog', or a capital letter",~(([a-z])|(dog)|([A-Z]))
+"lines having either string 'dog', string 'truck', or character before vowel",((dog)|(truck)|(.)).*([AEIOUaeiou]).*
+"lines with the string 'dog' before a number and the string 'truck', character, or capital letter",((dog).*([0-9]).*)&((truck)|(.)|([A-Z]))
+Items without 'dog' or any letter.,~(([A-Z])|(dog)|([a-z]))
+"lines containing string 'dog' followed by string 'truck', 3 or more times",".*(dog.*truck.*){3,}.*"
+"lines not having 'dog', a capital letter",~((dog)&([A-Z])&([A-Za-z]))
+"lines containing the string 'dog', five or more times or beginning with a vowel","((dog){5,})|(([AEIOUaeiou])(.*))"
+"lines with words that contain a letter followed by a lower-case letter, zero or more times",(\b([A-Za-z]).*([a-z]).*\b)*
+lines with a letter before a lower-case letter then capital letter,(.*[A-Za-z].*).*([a-z].*[A-Z].*).*
+lines with a number 4 times before a letter,"(([0-9]){4,}).*([A-Za-z]).*"
+lines with lower-case letter and a character,([a-z].*..*)+
+lines with vowels preceding a character,(.).*([AEIOUaeiou]).*
+A lower-case letter after lines with a character or a number.,((.)|([0-9])).*([a-z]).*
+lines that do not have upper or lower case letter and do not contain the string 'dog',~(([A-Za-z])&([a-z])&(dog))
+lines with a capital letter preceded by a vowel or by the string 'dog',(([AEIOUaeiou])|(dog)).*([A-Z]).*
+lines with a letter before string 'dog' and a number,([A-Za-z]).*((dog)&([0-9])).*
+lines with words ending in zero or more characters,(\b(.*)(.)\b)*
+"lines having either a capital letter, a lower-case letter, or the string 'dog' and the string 'truck'",\b(([A-Z])|([a-z])|(dog))&(truck)\b
+lines with a character or lower-case letter ending in string 'dog',((.)|([a-z])).*((.*)(dog)).*
+"lines with a vowel, number, or letter",.*([AEIOUaeiou])|([0-9])|([A-Za-z]).*
+lines which are containing the string 'dog' before ending with the string 'truck',(.*dog.*).*((.*)(truck)).*
+lines beginning with either a number or a capital letter,(([0-9])|([A-Z]))(.*)
+"lines that include 'dog' plus a, e, i, o or u",.*(dog)&([AEIOUaeiou]).*
+"lines containing ""dog"" or 7 lower-case letters","((dog)|([a-z])){7,}"
+"lines without the string 'dog', without a vowel, and without a capital letter",~((dog)&([AEIOUaeiou])&([A-Z]))
+lines with the string 'dog' or character and vowel,(.*dog.*)|((.)&([AEIOUaeiou]))
+"lines that contain a character followed by a letter, at least twice","((.){2,}).*([A-Za-z]).*"
+lines with 6 or more of a capital letter before a character,"([A-Z].*..*){6,}"
+lines containing the string 'dog' or 3 or more numbers,"(.*dog.*)|(([0-9]){3,})"
+lines with 6 or more numbers,"([0-9]){6,}"
+lines not having letter followed by string 'dog' before capital letter,~(([A-Za-z].*dog.*).*([A-Z]).*)
+lines with words with string 'dog' or letter at least once,\b((dog)|([A-Za-z]))+\b
+lines ending with a character before the string 'dog',(.*)(..*dog.*)
+"Lines that don't have a lower-case letter, or the string ' dog' and no letter",~(([a-z])&(dog)&([A-Za-z]))
+"lines with string 'dog' before letter, 2 or more times","(dog).*(([A-Za-z]){2,}).*"
+"lines with words, string 'dog', and capital letter before string 'truck'",\b((dog)&([A-Z])).*(truck).*\b
+: lines ending with words with vowel or letter,(.*)(\b([AEIOUaeiou])|([A-Za-z])\b)
+lines that contain words with the string 'dog' and which also contain the string 'truck',\b(dog)&(.*truck.*)\b
+Lines without a number followed by 5 or more times a vowel,"~(([0-9].*[AEIOUaeiou].*){5,})"
+"lines with either the string 'dog', a character, or the string 'truck' followed by a capital letter",((dog)|(.)|(truck)).*([A-Z]).*
+Lines starting with words a long with numbers,(\b([0-9])*\b)(.*)
+lines with a letter before a vowel,(([A-Z])|([A-Za-z])).*([AEIOUaeiou]).*
+"lines with the string 'dog', 'truck' and 'ring' before a capital letter",((dog)&(truck)).*(([A-Z])|(ring)).*
+lines with a number before lower-case letter then string 'dog',([0-9].*[a-z].*).*(~(dog)).*
+lines with words and starting in 3 or more characters,"\b((.)(.*)){3,}\b"
+lines with a vowel or without a capital letter,(([AEIOUaeiou])|(~([A-Z])))+
